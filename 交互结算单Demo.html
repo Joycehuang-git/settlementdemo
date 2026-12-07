@@ -1,0 +1,1697 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>福建电力交易中心有限公司2026年08月交易结算单</title>
+<style>
+/* Business-system visual language: white work surface, restrained navy, rules and tables. */
+:root{
+  --ink:#222b36;--ink2:#394552;--muted:#657180;--faint:#8993a0;
+  --line:#d5dce5;--line2:#e0e5eb;--line3:#e9edf2;--bg:#f3f5f7;
+  --paper:#fff;--panel:#f8f9fb;--head:#f1f4f7;--hover:#edf3fa;--dark:#20344f;
+  --blue:#285c9c;--accent:#245caa;--positive:#287465;--negative:#a34b35;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;height:100%;overflow:hidden}
+body{background:var(--bg);color:var(--ink);font:14px/1.5 "Microsoft YaHei","PingFang SC","Noto Sans CJK SC","Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+button,input,select{font:inherit}
+button{cursor:pointer}
+button:disabled{cursor:default}
+button:focus-visible,input:focus-visible,select:focus-visible,[role=button]:focus-visible{outline:2px solid #3978c1;outline-offset:2px}
+[hidden]{display:none!important}
+/* Existing navigation geometry and logo are preserved. */
+.topbar{height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 28px;background:#fff;border-bottom:1px solid #d7dde5}
+.brand{display:flex;align-items:center;gap:11px;min-width:0}
+.brand-logo{height:34px;width:auto;max-width:100%;object-fit:contain;display:block}
+.pkg-switch{display:flex;align-items:center;border:1px solid #d9e0e9;background:#fff;border-radius:3px;overflow:hidden}
+.pkg-tab{height:37px;padding:0 20px;border:0;border-right:1px solid #d9e0e9;background:white;color:#56616f;font-size:13px;font-weight:500;white-space:nowrap}
+.pkg-tab:last-child{border-right:0}.pkg-tab:hover{background:#f3f6fa}.pkg-tab.active{background:#20344f;color:#fff;font-weight:600}
+.workspace{display:flex;height:calc(100vh - 72px);min-height:0}
+.sidebar{flex:0 0 13.333%;background:#1b2a4a;border-right:1px solid #14223c;min-width:0}
+.main-area{flex:1 1 auto;min-width:0;min-height:0;display:flex}
+.statement-col{flex:1 1 0;min-width:0;min-height:0;display:flex;flex-direction:column;overflow:hidden;padding:14px 16px 14px}
+.qa-col{flex:0 0 clamp(320px,25vw,390px);min-width:0;min-height:0;display:flex;flex-direction:column;background:white;border-left:1px solid #dce1e8}
+/* Work tabs: a conventional underline instead of pill cards. */
+.ex-tabs{display:flex;align-items:stretch;gap:0;background:#fff;border:1px solid #dce2e9;border-bottom:1px solid #dce2e9;flex:0 0 auto;margin:0 0 12px;overflow-x:auto;padding:0 12px}
+.ex-tabs button{position:relative;border:0;border-bottom:3px solid transparent;border-radius:0;background:white;color:#596675;font-size:13px;font-weight:500;padding:11px 20px 9px;min-width:max-content;white-space:nowrap}
+.ex-tabs button:hover{color:#245caa;background:#f8fafc}
+.ex-tabs button[aria-selected=true]{color:#245caa;border-bottom-color:#245caa;font-weight:700}
+/* Retail filters and compact price overview. All values retain original click bindings. */
+.pkg-card{flex:0 0 auto;border:1px solid #dce2e9;background:#fff;margin-bottom:12px;box-shadow:none}
+.pkg-body{display:flex;flex-direction:column;gap:0;min-width:0}
+.pkg-info{display:flex;flex-wrap:wrap;align-items:center;gap:9px 19px;padding:10px 14px;border-bottom:1px solid #e2e7ed;background:#fff}
+.pkg-info-row{display:flex;align-items:center;gap:8px;min-width:0;padding:0;border:0}
+.pkg-info-k{font-size:12px;color:#657180;white-space:nowrap}
+.pkg-ico{display:none}
+.pkg-info-v{font-size:12px;color:#374552;font-weight:500}
+.pkg-select{height:30px;padding:3px 8px;border:1px solid #ccd5e0;border-radius:2px;background:white;color:#293645;font-size:12px}
+.pkg-dash{display:grid;grid-template-columns:3fr 1fr;gap:0;background:transparent;border:0;border-radius:0;padding:0;min-width:0}
+.pd-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0}
+.pd-stat{display:flex;flex-direction:column;justify-content:center;gap:5px;border-right:1px solid #e1e6ec;padding:12px 14px;min-width:0}
+.pd-dot{display:none}
+.pd-k{font-size:12px;color:#697685;font-weight:400}
+.pd-v,.pd-price{font-size:20px;line-height:1.3;color:#263647;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap;letter-spacing:-.35px}
+.pd-v em,.pd-price em{display:inline-block;color:#7d8794;font-size:10px;font-weight:400;font-style:normal;margin-left:4px;letter-spacing:0}
+.pd-gauge{display:flex;flex-direction:column;justify-content:center;gap:5px;padding:12px 14px;background:#f1f6fc}
+.pd-gauge .pd-k{color:#345c8d}.pd-gauge .pd-price{color:#245caa;font-size:21px}
+.pd-svg{display:none}
+.price-note{font-size:10.5px;color:#677c99;line-height:1.4;margin-top:1px}
+/* Settlement sheet: clear document hierarchy, denser financial tables. */
+.sheet{flex:1 1 auto;min-height:0;overflow:auto;background:#fff;border:1px solid #dce2e9;padding:16px 22px 22px;scrollbar-width:thin;display:flex;flex-direction:column}
+.stmt-top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.stmt-no{font-size:12px;color:#657180}
+.export-wrap{position:relative}
+.export-btn,.ex-btn,.qa-selection button{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:30px;padding:5px 11px;background:white;border:1px solid #cdd6e1;color:#344b68;border-radius:2px;font-size:12px}
+.export-btn:hover,.ex-btn:hover,.qa-selection button:hover:not(:disabled){border-color:#839ebf;background:#f6f9fd}
+.export-menu{display:none;position:absolute;right:0;top:calc(100% + 4px);width:190px;background:#fff;box-shadow:0 3px 10px #192d4620;border:1px solid #d3dbe6;z-index:30}
+.export-menu.show{display:block}.export-menu button{width:100%;padding:9px 10px;text-align:left;border:0;background:white;color:var(--ink);font-size:12px}.export-menu button:hover{background:#eef4fa}
+.demo-banner{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;padding:6px 0;margin:5px 0 4px;border-bottom:1px solid #e5e9ee;background:none;font-size:11.5px;color:#657180}
+.demo-banner b{font-weight:500;color:#926226}.demo-banner span{font-size:11px;color:#657180}
+.demo-context{font-size:11.5px;color:#687586;margin:6px 0 4px;line-height:1.5}
+.stmt-title{font-size:clamp(17px,1.45vw,23px);font-weight:700;color:#222e3b;text-align:center;line-height:1.5;margin:13px 0 14px;letter-spacing:.3px}
+.stmt-subject{font-size:12px;color:#5e6b79;margin:5px 0 9px}
+.sec-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:21px 0 7px}
+.sec-title{font-size:14px;font-weight:700;color:#29384a;letter-spacing:.2px}
+.sec-unit,.unit{font-size:11px;color:#748090;position:static;text-align:right}
+.tbl{width:100%;border-collapse:collapse;table-layout:fixed;font-size:12.5px;font-variant-numeric:tabular-nums}
+.tbl th,.tbl td{border:1px solid #d8dfe7;padding:7px 6px;vertical-align:middle;line-height:1.5;overflow-wrap:anywhere}
+.tbl th{background:#edf1f5;color:#405062;font-size:12px;font-weight:600;text-align:center}
+.tbl tbody td{height:37px}
+.tbl td.center{text-align:center}.tbl td.num{text-align:right;white-space:normal;letter-spacing:0}
+.tbl .strong,.tbl.summary-tbl tbody td.num{font-weight:600}
+.tbl td.code{font-size:11.5px;letter-spacing:0;white-space:normal}
+.tbl td.note,.stmt-note{font-size:11px;color:#6c7885;line-height:1.55}
+.tbl td.empty{color:#87929f}
+.tbl .section td{background:#e9eef4;font-weight:700;color:#3a4d63;text-align:left}
+.tbl .total td{background:#f0f3f7;font-weight:700}
+.tbl.subj-tbl tbody tr:nth-child(even){background:#fbfcfd}
+.tbl tbody tr:hover{background:#f0f5fb!important}
+.subj-in{display:inline-block;line-height:1.5;padding:0;border:0}
+.subj-in.lv1{font-weight:700;color:#2a3849}.subj-in.lv2{font-weight:600;color:#4b5a69}
+.stmt-note{margin-top:8px}
+.sheet-footer{margin-top:auto;display:flex;align-items:flex-end;justify-content:space-between;padding:24px 0 0;gap:12px}
+.sign{font-size:12px;line-height:1.9;color:#63707c}
+.seal{display:flex;flex-direction:column;padding:8px 13px;border:1px dashed #a6aeb9;border-radius:0;color:#77818e;transform:none;align-items:center;font-size:11px;gap:2px}
+.seal span:last-child{font-size:10px}
+/* Exact color-linked formula markers are intentionally retained, not decorative hues. */
+.val,.alt-calc,.green-calc{display:inline-block;padding:1px 2px;border-radius:2px;color:inherit}
+.val.calc-link,.alt-calc,.green-calc{cursor:pointer;text-decoration:underline;text-decoration-color:#95aac4;text-underline-offset:3px;text-decoration-thickness:1px}
+.val.calc-link:hover,.alt-calc:hover,.green-calc:hover{background:#e8eff8;color:#245caa}
+.val.chip,.alt-calc.chip,.green-calc.chip{font-weight:700;text-decoration:none}
+.chip.v-b{background:#C3D9FE;color:#163C9E}
+.chip.v-t{background:#B4EFE6;color:#0B5F58}
+.chip.v-o{background:#FFD9B3;color:#9A3B0B}
+.chip.v-v{background:#DDD2FD;color:#5B21B6}
+.chip.v-p{background:#FACEE4;color:#9D174D}
+.chip.v-a{background:#BAE8F5;color:#0B5C6B}
+.chip.v-a2{background:#FDE28A;color:#8A4B0B}
+.chip.v-g{background:#DDE5F0;color:#334155}
+/* Right side becomes a rule consultation workbench rather than chat bubbles. */
+.qa-head{padding:16px 16px 12px;border-bottom:1px solid #dce2e9;flex:0 0 auto}
+.qa-title{font-size:17px;font-weight:700;display:flex;align-items:baseline;gap:10px;color:#27374a}
+.qa-tag{font-size:11px;color:#697685;font-weight:400;border:0;background:transparent;padding:0;letter-spacing:0}
+.qa-sub{font-size:11.5px;line-height:1.6;color:#6e7b89;margin-top:5px}
+.qa-box{flex:0 1 auto;min-height:0;margin:0;border:0;background:white}
+.qh{display:flex;align-items:center;justify-content:space-between;padding:10px 15px 6px;font-size:12px;font-weight:600;color:#34465a;border:0}
+.qh-hint{font-size:10.5px;font-weight:400;color:#718092}
+#faqList{max-height:170px;overflow:auto;scrollbar-width:thin;margin:0 12px 7px}
+.faq-item{display:flex;align-items:center;gap:8px;width:100%;padding:7px 5px;border:0;border-bottom:1px solid #e9edf1;background:#fff;text-align:left;font-size:12px;color:#36495e;line-height:1.45}
+.faq-item:hover{background:#f0f5fb;color:#245caa}
+.faq-no{font-size:10px;color:#7f8c9b;flex:0 0 17px;font-variant-numeric:tabular-nums}
+.faq-q{flex:1;min-width:0;overflow-wrap:anywhere}
+.faq-arrow{font-size:15px;color:#8699af;flex:0 0 auto}
+.qa-selection{flex:0 0 auto;display:flex;gap:7px;flex-wrap:wrap;align-items:center;padding:9px 15px;margin:0;background:#f4f6f9;border-top:1px solid #e0e5eb;border-bottom:1px solid #dce2e9;font-size:11.5px;color:#546475}
+.qa-selection span{flex:1 1 100%;overflow-wrap:anywhere}
+.qa-selection button{min-height:25px;padding:3px 8px;font-size:11px}
+.qa-selection button:disabled{opacity:.44}
+.qa-thread{min-height:90px;flex:1 1 0;overflow:auto;padding:5px 15px 12px;background:#fff;scrollbar-width:thin}
+.msg{display:flex;margin:0;padding:11px 0;gap:0;border-bottom:1px solid #edf0f3;align-items:flex-start}
+.msg .avatar{display:none}
+.msg-body,.msg.calc .msg-body{flex:1;max-width:100%;min-width:0}
+.msg.user{flex-direction:row}
+.msg.user .msg-body{align-items:stretch}
+.msg-name{display:block;font-size:10.5px;color:#7d8895;font-weight:400;margin-bottom:4px}
+.msg.assistant .msg-name{color:#526c8a}
+.bubble,.msg.assistant .bubble,.msg.user .bubble{white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal;background:transparent;border:0;border-radius:0;box-shadow:none;padding:0;font-size:12px;line-height:1.75;color:#303d4c}
+.msg.user .bubble{font-weight:600;color:#245caa;background:#f2f6fc;padding:6px 8px;border-left:2px solid #8ca9cf}
+.calc-card{display:flex;flex-direction:column;gap:7px;white-space:normal}
+.cc-label{font-weight:700;color:#2b405a;font-size:13px;border-left:3px solid #6592c7;padding-left:8px}
+.cc-formula{font-size:12px;line-height:1.65;color:#40556d}
+.cc-values{background:#f6f8fb;border:1px solid #dce4ed;border-radius:0;padding:9px 8px;font-size:11.5px;line-height:1.7;font-weight:600;text-align:left;overflow-wrap:anywhere}
+.cc-values em{font-size:10px;font-weight:400;font-style:normal;color:#738092}
+.cc-clause,.trace-detail,.trace-source{font-size:11.5px;line-height:1.65;color:#667383}
+.cc-clause,.trace-source{border-top:1px solid #e4e9ef;padding-top:6px}
+.cc-clause b{color:#4a5a6b}
+.trace-source summary{cursor:pointer;color:#2c5d92;font-weight:600}
+.trace-source p{margin:5px 0}
+.qa-composer{display:flex;gap:8px;flex:0 0 auto;border-top:1px solid #dce2e9;padding:11px 14px;background:#fff}
+.qa-composer input{flex:1;min-width:0;height:35px;border:1px solid #cbd5e0;border-radius:2px;padding:0 9px;font-size:12px;color:#293747}
+.qa-composer input::placeholder{color:#86929e}
+.qa-composer button{min-width:56px;border:1px solid #285c9c;background:#285c9c;color:white;border-radius:2px;padding:0 11px;font-size:12px}
+.qa-composer button:hover{background:#214b80}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,10px);opacity:0;pointer-events:none;background:#20344f;color:#fff;font-size:12px;padding:9px 15px;border-radius:3px;z-index:50;transition:opacity .15s,transform .15s}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+/* All additional functionality uses one white document-like surface. */
+.ex-panel{flex:1 1 auto;min-height:0;overflow:auto;background:#fff;border:1px solid #dce2e9;padding:19px 21px 21px;scrollbar-width:thin}
+.ex-head{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap;margin:0 0 14px;border-bottom:1px solid #dce3ec;padding-bottom:12px}
+.ex-head h2{font-size:20px;font-weight:700;margin:0 0 4px;letter-spacing:.25px;color:#26384d}
+.ex-sub{font-size:11.5px;color:#6b7888;line-height:1.65}
+.ex-context{display:flex;align-items:center;flex-wrap:wrap;gap:9px 16px;border:0;background:#f4f6f8;padding:9px 11px;margin-bottom:17px;font-size:12px;color:#546374}
+.ex-context b{font-weight:600;color:#324354}
+.ex-context label{display:flex;align-items:center;gap:6px}
+.ex-context select,.ex-input{min-width:0;border:1px solid #cbd5e1;border-radius:2px;background:#fff;padding:6px 8px;color:#293848;font-size:12px}
+.ex-badge{font-size:11px;color:#748090;background:none;padding:0;border:none}
+.ex-badge.warn{color:#91662f}
+.ex-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid #dce2e9;background:#fff;margin:0 0 16px;gap:0}
+.ex-grid.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ex-card{background:#fff;border:0;border-bottom:1px solid #e1e6ed;border-radius:0;padding:16px 0;margin:0;box-shadow:none;min-width:0}
+.ex-card h3{font-size:14px;color:#293b50;font-weight:700;margin:0 0 12px}
+.ex-card h3 .ex-badge{margin-left:7px;font-weight:400}
+.ex-grid>.ex-card{border:0;border-right:1px solid #dce2e9;padding:13px 12px;margin:0}
+.ex-grid>.ex-card:last-child{border-right:0}
+.ex-card.emph{background:#f1f5fa}
+.ex-metric-name{font-size:12px;color:#657383;margin-bottom:6px}
+.ex-metric-value{font-size:clamp(16px,1.55vw,25px);font-weight:650;color:#24364c;line-height:1.3;letter-spacing:-.35px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.ex-card.emph .ex-metric-value{color:#245caa}
+.ex-metric-unit{font-size:10px;color:#778493;margin-left:4px;font-weight:400}
+.ex-card.emph .ex-sub,.ex-card.emph .ex-metric-unit,.ex-card.emph .ex-metric-name{color:#657383}
+.ex-row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:9px 0;font-size:12px}
+.ex-row strong,.ex-row b{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
+.ex-line{border-top:1px solid #dce3eb;margin:12px 0}
+/* subdued bar charts, numerical labels and a baseline instead of ornamental illustrations */
+.ex-track{height:12px;background:#eef1f5;border-radius:0;flex:1;min-width:25px;overflow:hidden}
+.ex-fill{height:100%;background:#7c98ba;border-radius:0}
+.ex-fill.teal{background:#4d897e}.ex-fill.neg{background:#b3846c}
+.ex-trend{height:135px;display:flex;align-items:flex-end;justify-content:space-around;border-bottom:1px solid #b7c4d4;padding:0 12px;margin:9px 0 4px;gap:12px}
+.ex-col{height:100%;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:4px;min-width:0}
+.ex-col .ex-h{width:70%;max-width:80px;background:#9aafc8;border-radius:0;min-height:1px}
+.ex-col.current .ex-h{background:#315f96}.ex-col strong{font-size:11.5px;font-weight:600;font-variant-numeric:tabular-nums}
+.ex-trend-label{display:flex;justify-content:space-around;gap:12px;margin:0 0 10px;padding:0 12px;color:#677586;font-size:11.5px}
+.ex-notice{border-left:2px solid #9bafc8;background:#f4f6f9;padding:9px 11px;margin:10px 0;font-size:11.5px;color:#5d6d80;line-height:1.7;border-radius:0}
+.ex-notice.warn{background:#faf7ef;border-color:#bca16a;color:#7b663d}
+.ex-btn.primary{background:#285c9c;border-color:#285c9c;color:white}
+.ex-btn.primary:hover{background:#214c81;border-color:#214c81}
+.ex-actions{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}
+.ex-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 20px}
+.ex-fields label{display:flex;flex-direction:column;gap:5px;font-size:12px;font-weight:500;color:#45566b}
+.ex-fields input{width:100%;height:35px;font-weight:500;font-variant-numeric:tabular-nums}
+.ex-table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:12px}
+.ex-table td,.ex-table th{padding:9px 8px;border:1px solid #dce2e9;overflow-wrap:anywhere;text-align:right;vertical-align:middle}
+.ex-table th{background:#eef2f6;color:#45576a;font-weight:600}
+.ex-table td:first-child,.ex-table th:first-child{text-align:left}
+.ex-table td{font-variant-numeric:tabular-nums}
+.ex-table .lower{font-weight:700;color:#287465}
+.ex-timeline{display:flex;flex-direction:column;border-left:2px solid #c7d3e0;margin:7px 0 5px 6px;padding-left:15px}
+.ex-event{position:relative;margin-bottom:13px}
+.ex-event:last-child{margin-bottom:0}
+.ex-event:before{content:"";position:absolute;left:-20px;top:6px;width:8px;height:8px;background:#768da9;border:2px solid #fff}
+.ex-event b{display:block;font-size:13px;color:#32465c;margin:2px 0;font-weight:600}
+.ex-event p{font-size:11.5px;line-height:1.65;color:#657383;margin:3px 0}
+.ex-summary{font-size:12px;white-space:pre-wrap;line-height:1.9;color:#3e4d5f}
+.ex-card summary{cursor:pointer;color:#2c5c91}
+@media(max-width:1450px){
+ .statement-col{padding:12px}.sheet,.ex-panel{padding:15px 16px}
+ .pd-stat,.pd-gauge{padding:10px 9px}.pd-v,.pd-price{font-size:17px}.pd-gauge .pd-price{font-size:18px}
+ .tbl th,.tbl td{padding:6px 4px}.tbl{font-size:12px}.tbl th{font-size:11.5px}
+ .ex-tabs button{padding:10px 14px 8px}
+}
+@media(max-width:1050px){
+ .qa-col{flex-basis:290px}.statement-col{padding:10px}.sheet,.ex-panel{padding:12px}
+ .pd-v,.pd-price,.pd-gauge .pd-price{font-size:15px}.pd-v em,.pd-price em{display:block;margin:1px 0 0;font-size:10px}
+ .pkg-info{gap:7px 12px}.ex-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.ex-metric-value{font-size:16px}
+ .tbl{min-width:625px}.sheet{overflow-x:auto}
+}
+@media(max-width:760px){
+ html,body{height:auto;overflow:auto}.topbar{height:auto;min-height:65px;flex-wrap:wrap;gap:10px;padding:12px 14px}
+ .brand-logo{height:28px}.pkg-tab{padding:0 12px;height:32px}.workspace{height:auto;min-height:calc(100vh - 70px)}.sidebar{flex-basis:28px}.main-area{flex-direction:column}
+ .statement-col{overflow:visible;flex:auto;padding:9px}.qa-col{flex:auto;min-height:400px;border-top:1px solid #dce2e9;border-left:0}
+ .sheet,.ex-panel{overflow-x:auto;max-height:none}.qa-thread{max-height:400px;min-height:160px}
+ .ex-tabs button{padding:9px 12px 7px}.pkg-dash{grid-template-columns:1fr}.pd-gauge{border-top:1px solid #dce2e9}
+ .pd-stats .pd-stat:last-child{border-right:0}.pd-gauge .pd-price{font-size:18px}.ex-grid,.ex-grid.two{grid-template-columns:1fr}.ex-grid>.ex-card{border-right:0;border-bottom:1px solid #dce2e9}
+ .ex-grid>.ex-card:last-child{border-bottom:0}.ex-fields{grid-template-columns:1fr}
+}
+@media print{
+ @page{size:A4;margin:12mm}
+ html,body{height:auto!important;overflow:visible!important;background:white!important}
+ .topbar,.sidebar,.qa-col,.toast,.ex-tabs,.pkg-card,.export-wrap,.ex-actions,.ex-context{display:none!important}
+ .workspace,.main-area,.statement-col{display:block!important;width:100%!important;height:auto!important;overflow:visible!important;padding:0!important}
+ .sheet,.ex-panel{overflow:visible!important;border:0!important;padding:0!important;height:auto!important;max-height:none!important}
+ .tbl{min-width:0!important}.tbl tr{break-inside:avoid}.tbl thead{display:table-header-group}
+}
+
+.rules-table th,.rules-table td{text-align:left;line-height:1.65}.rules-table th:first-child{width:22%}
+
+</style>
+</head>
+<body>
+
+  <!-- ===================== 导航栏 ===================== -->
+  <header class="topbar">
+    <div class="brand">
+      <img class="brand-logo" id="brandLogo" src="data:image/png;base64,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" alt="福建电力交易中心">
+    </div>
+    <nav class="pkg-switch" id="idSwitch">
+      <button class="pkg-tab" data-id="gen">发电企业</button>
+      <button class="pkg-tab" data-id="retailer">售电公司</button>
+      <button class="pkg-tab active" data-id="user">零售用户</button>
+    </nav>
+  </header>
+
+  <!-- ===================== 工作区 ===================== -->
+  <div class="workspace">
+
+    <!-- 系统导航（暂时留白） -->
+    <aside class="sidebar"></aside>
+
+    <div class="main-area">
+
+    <!-- 左侧：结算单 -->
+    <section class="statement-col">
+<nav class="ex-tabs" id="exTabs" aria-label="结算服务功能"><button type="button" data-ex-tab="detail" aria-selected="true">结算明细</button><button type="button" data-ex-tab="analysis" aria-selected="false">结算分析</button><button type="button" data-ex-tab="trial" aria-selected="false">套餐试算</button><button type="button" data-ex-tab="rules" aria-selected="false">规则指引</button></nav>
+<div class="ex-panel" id="exPanel" hidden></div>
+
+      <!-- 套餐信息卡片：左信息 / 中价格切换 / 右执行价与水平 -->
+      <div class="pkg-card">
+        <div class="pkg-body">
+          <div class="pkg-info">
+            <div class="pkg-info-row">
+              <span class="pkg-info-k"><svg class="pkg-ico" viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="2"/><path d="M2 6h12M5 2v3M11 2v3"/></svg>结算月份</span>
+              <select id="monthSelect" class="pkg-select">
+                <option value="2026年08月">2026年08月</option>
+                <option value="2026年07月">2026年07月</option>
+                <option value="2026年06月">2026年06月</option>
+              </select>
+            </div>
+            <div class="pkg-info-row">
+              <span class="pkg-info-k"><svg class="pkg-ico" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="2" width="10" height="12" rx="1.5"/><path d="M6 5h1M9 5h1M6 8h1M9 8h1M6 11h4"/></svg>售电公司</span>
+              <span class="pkg-info-v">示例售电公司（脱敏）</span>
+            </div>
+            <div class="pkg-info-row">
+              <span class="pkg-info-k"><svg class="pkg-ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 5h10M3 11h10"/><circle cx="6" cy="5" r="1.6"/><circle cx="10" cy="11" r="1.6"/></svg>结算方式</span>
+              <select id="pkgSelect" class="pkg-select">
+                <option value="fixed">固定价格套餐</option>
+                <option value="floor">保底零售套餐</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="pkg-dash">
+            <div class="pd-stats">
+              <div class="pd-stat">
+                <i class="pd-dot tone-blue"></i>
+                <span class="pd-k">套餐价</span>
+                <span class="pd-v"><span data-bind="settlePrice" class="val calc-link" data-calc="pkgprice" data-val="380.000">380.000</span><em>元/MWh</em></span>
+              </div>
+              <div class="pd-stat">
+                <i class="pd-dot tone-aqua"></i>
+                <span class="pd-k">电能量封顶</span>
+                <span class="pd-v"><span data-bind="cap1" class="val calc-link" data-calc="cap1" data-val="379.208">379.208</span><em>元/MWh</em></span>
+              </div>
+              <div class="pd-stat">
+                <i class="pd-dot tone-lime"></i>
+                <span class="pd-k">绿电封顶</span>
+                <span class="pd-v"><span data-bind="cap2" class="val calc-link" data-calc="cap2" data-val="6.974">6.974</span><em>元/MWh</em></span>
+              </div>
+            </div>
+            <div class="pd-gauge">
+              <div class="pd-k">执行结算价</div>
+              
+              <div class="pd-price"><span data-bind="price" class="val calc-link" data-calc="price" data-val="379.208">379.208</span><em>元/MWh</em></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 结算单纸张 -->
+      <div class="sheet">
+        <div class="stmt-top">
+          <div class="stmt-no" id="stmtNo">结算单编号：FJPX-2026-08-xxxxxxxx</div>
+          <div class="export-wrap">
+            <button class="export-btn" id="exportBtn" type="button">导出
+              <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="export-menu" id="exportMenu">
+              <button type="button" data-export="pdf">导出 PDF（打印 / 另存为）</button>
+              <button type="button" data-export="csv">导出 CSV（结算明细）</button>
+            </div>
+          </div>
+        </div>
+        <div class="demo-banner"><b>演示单据</b><span>模拟／脱敏数据，不作为正式结算依据</span></div>
+        <div class="demo-context" id="demoContext"></div>
+        <div id="retailView">
+        <h1 class="stmt-title" id="stmtTitle">福建电力交易中心有限公司2026年08月交易结算单</h1>
+        <div class="stmt-subject">xxxxxxxx：</div>
+
+        <!-- 表一：结算汇总 -->
+        <div class="sec-head"><span class="sec-title">结算汇总</span><span class="sec-unit">单位：兆瓦时、元</span></div>
+        <table class="tbl summary-tbl">
+          <colgroup>
+            <col style="width:13%;">
+            <col style="width:17%;">
+            <col style="width:17%;">
+            <col style="width:16%;">
+            <col style="width:16%;">
+            <col style="width:21%;">
+          </colgroup>
+          <thead>
+            <tr>
+              <th>期间</th>
+              <th>实际用电量</th>
+              <th>结算电量</th>
+              <th>合同电量</th>
+              <th>偏差电量</th>
+              <th>结算电费</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="center strong">本月</td>
+              <td class="num"><span class="val v-b calc-link" data-calc="qty" data-bind="elec" data-val="3.720">3.720</span></td>
+              <td class="num"><span class="val v-b calc-link" data-calc="qty" data-bind="elec" data-val="3.720">3.720</span></td>
+              <td class="center empty">/</td>
+              <td class="center empty">/</td>
+              <td class="num"><span class="val v-o calc-link" data-bind="cost" data-calc="fee" data-val="1410.65">1410.65</span></td>
+            </tr>
+            <tr>
+              <td class="center strong">大写金额</td>
+              <td class="num" colspan="5"><span class="val v-o calc-link" data-bind="daxie" data-calc="daxie" data-val="1410.65">壹仟肆佰壹拾圆陆角伍分</span></td>
+            </tr>
+          </tbody>
+        </table>
+
+        <!-- 表二：结算科目明细 -->
+        <div class="sec-head"><span class="sec-title">结算科目明细</span><span class="sec-unit">单位：兆瓦时、元/兆瓦时、元</span></div>
+        <table class="tbl subj-tbl">
+          <colgroup>
+            <col style="width:12%;">
+            <col style="width:28%;">
+            <col style="width:14%;">
+            <col style="width:11%;">
+            <col style="width:12%;">
+            <col style="width:11%;">
+            <col style="width:12%;">
+          </colgroup>
+          <thead>
+            <tr>
+              <th>结算科目编码</th>
+              <th>结算科目</th>
+              <th>分月交易计划电量</th>
+              <th>结算电量</th>
+              <th>结算电价/均价</th>
+              <th>结算电费</th>
+              <th>备注</th>
+            </tr>
+          </thead>
+          <tbody id="subjectBody"></tbody>
+        </table>
+        <div id="greenView"></div>
+        </div>
+        <div id="altView" style="display:none"></div>
+
+        <!-- 落款 -->
+        <div class="sheet-footer">
+          <div class="sign">
+            <div>结算机构：福建电力交易中心有限公司</div>
+            <div id="genDate">生成日期：2026年08月31日</div>
+          </div>
+          <div class="seal demo-seal"><span>演示原型</span><span>非正式印章</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 右侧：智问 -->
+    <aside class="qa-col">
+      <div class="qa-head">
+        <div class="qa-title">智问 <span class="qa-tag">本地规则问答</span></div>
+        <div class="qa-sub">点击结算数字可查看公式与条款依据。本页面为规则问答演示，未接入大模型。</div>
+      </div>
+
+      <div class="qa-box">
+        <div class="qh"><span>常用问题</span><span class="qh-hint"></span></div>
+        <div id="faqList"></div>
+      </div>
+
+      <div class="qa-selection" id="qaSelection"><span id="selectionText">当前：尚未选择科目</span><button type="button" id="locateCalc" disabled>定位数据</button><button type="button" id="resetCalc">清除</button></div>
+      <div class="qa-thread" id="thread" role="log" aria-live="polite"></div>
+
+      <div class="qa-composer">
+        <input id="qaInput" type="text" placeholder="输入您的问题…" autocomplete="off">
+        <button id="qaSend" type="button">发送</button>
+      </div>
+    </aside>
+
+    </div>
+
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+<script>
+  const MONTHS = ['2026年08月', '2026年07月', '2026年06月'];
+  const MONTH_DATA = {
+    '2026年08月': {
+      fixed: { qty: '3.720', fee: '1410.65', daxie: '壹仟肆佰壹拾圆陆角伍分' },
+      floor: { qty: '5.000', fee: '1896.04', daxie: '壹仟捌佰玖拾陆圆零肆分' }
+    },
+    '2026年07月': {
+      fixed: { qty: '4.050', fee: '1535.79', daxie: '壹仟伍佰叁拾伍圆柒角玖分' },
+      floor: { qty: '4.600', fee: '1744.36', daxie: '壹仟柒佰肆拾肆圆叁角陆分' }
+    },
+    '2026年06月': {
+      fixed: { qty: '3.250', fee: '1232.43', daxie: '壹仟贰佰叁拾贰圆肆角叁分' },
+      floor: { qty: '4.200', fee: '1592.67', daxie: '壹仟伍佰玖拾贰圆陆角柒分' }
+    }
+  };
+
+  const PACKAGES = {
+    fixed: {
+      name: '固定价格套餐',
+      settlePrice: '380.000',
+      cap1: '379.208',
+      cap2: '6.974',
+      price: '379.208',
+      subjectsMeta: [
+        { code: '01', name: '电能清分', level: 1 },
+        { code: '0101', name: '中长期交易', level: 2 },
+        { code: '0101020301', name: '零售电能量交易（固定价格套餐）', level: 3 }
+      ],
+      faqs: [
+        {
+          q: '结算电费是怎么计算出来的？',
+          keys: ['电费', '算', '计算'],
+          a: '结算电费 = 结算电量 × 结算电价/均价。点击结算单中的电费数字，即可看到当前月份、当前套餐的具体代入过程。'
+        },
+        {
+          q: '套餐结算价 380.000，为什么按 379.208 结算？',
+          keys: ['380', '379', '封顶', '约定'],
+          a: '固定价格套餐的约定价为 380.000 元/MWh，但套餐电能量封顶价（P封顶1）为 379.208 元/MWh，结算时按封顶价执行，因此结算电价为 379.208 元/MWh。'
+        },
+        {
+          q: 'P封顶1、P封顶2 分别是什么？',
+          keys: ['P封顶', '封顶价', '6.974'],
+          a: 'P封顶1 为套餐电能量封顶价格（379.208 元/MWh）；P封顶2 为套餐绿色电力环境价值封顶价格（6.974 元/MWh），用于限制对应费用的上限。'
+        },
+        {
+          q: '为什么合同电量、偏差电量显示为“/”？',
+          keys: ['合同', '偏差', '斜杠', '/'],
+          a: '本单为零售电能量交易结算，按实际用电量清分，不涉及合同电量拆分与偏差电量，故对应栏位为“/”。'
+        },
+        {
+          q: '电能清分、中长期、零售电能量是什么关系？',
+          keys: ['科目', '层级', '清分', '中长期', '关系'],
+          a: '结算科目逐级细分：每月 → 01 电能清分 → 0101 中长期交易 → 0101020301 零售电能量交易（固定价格套餐）。由于当前每一级都只有一个子科目，各级电量、电费暂时相同。'
+        }
+      ]
+    },
+    floor: {
+      name: '保底零售套餐',
+      settlePrice: '379.208',
+      cap1: '379.208',
+      cap2: '6.974',
+      price: '379.208',
+      subjectsMeta: [
+        { code: '01', name: '电能清分', level: 1 },
+        { code: '0101', name: '中长期交易', level: 2 },
+        { code: '0101020301', name: '零售电能量交易（保底零售套餐）', level: 3 }
+      ],
+      faqs: [
+        {
+          q: '结算电费是怎么计算出来的？',
+          keys: ['电费', '算', '计算'],
+          a: '结算电费 = 结算电量 × 结算电价/均价。点击结算单中的电费数字，即可看到当前月份、当前套餐的具体代入过程。'
+        },
+        {
+          q: '“保底零售套餐”的套餐结算价怎么确定？',
+          keys: ['保底', '结算价', '379'],
+          a: '保底零售套餐的套餐结算价 = 保底用户结算价格 = 379.208 元/MWh，即用户按该保底价格结算。'
+        },
+        {
+          q: 'P封顶1、P封顶2 分别是什么？',
+          keys: ['P封顶', '封顶价', '6.974'],
+          a: 'P封顶1 为套餐电能量封顶价格（379.208 元/MWh）；P封顶2 为套餐绿色电力环境价值封顶价格（6.974 元/MWh），用于限制对应费用的上限。'
+        },
+        {
+          q: '为什么合同电量、偏差电量显示为“/”？',
+          keys: ['合同', '偏差', '斜杠', '/'],
+          a: '本单为零售电能量结算，按实际用电量清分，不涉及合同电量拆分与偏差电量，故对应栏位为“/”。'
+        },
+        {
+          q: '电能清分、中长期、零售电能量是什么关系？',
+          keys: ['科目', '层级', '清分', '中长期', '关系'],
+          a: '结算科目逐级细分：每月 → 01 电能清分 → 0101 中长期交易 → 0101020301 零售电能量交易（保底零售套餐）。由于当前每一级都只有一个子科目，各级电量、电费暂时相同。'
+        }
+      ]
+    }
+  };
+
+  let current = 'fixed';
+  let currentMonth = '2026年08月';
+  let priceOffset = 0;
+  const PRICE_DEFS = [
+    { key: 'settlePrice', label: '套餐价' },
+    { key: 'cap1', label: '电能量封顶' },
+    { key: 'cap2', label: '绿电封顶' }
+  ];
+
+  const thread = document.getElementById('thread');
+  const faqList = document.getElementById('faqList');
+  const input = document.getElementById('qaInput');
+
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  }
+
+  /* 同一数值 → 同一颜色 */
+  function colorCls(v) {
+    v = String(v);
+    if (v === '3.720') return 'v-b';
+    if (v === '379.208') return 'v-t';
+    if (v === '1410.65') return 'v-o';
+    if (v === '380.000') return 'v-v';
+    if (v === '6.974') return 'v-p';
+    return 'v-g';
+  }
+
+  function chip(val, cls) {
+    return '<span class="val chip ' + cls + '">' + val + '</span>';
+  }
+
+  /* 各计算结果的公式与条款依据 */
+  const CALCS = {
+    price: function (p) {
+      return {
+        q: '结算电价/均价是怎么确定的？',
+        label: '结算电价/均价',
+        formula: '结算电价 = min（套餐结算价，电能量封顶价 P封顶1）',
+        values: chip(p.price, 'v-t') + '<em>元/MWh</em> = min（' + chip(p.settlePrice, colorCls(p.settlePrice)) + '，' + chip(p.cap1, 'v-t') + '）',
+        chips: [p.price, p.settlePrice, p.cap1],
+        clause: '《福建电力市场零售交易实施细则（试行）》（闽电交市场〔2025〕77号）第二十八条：零售套餐结算价不得高于套餐电能量封顶价格，超过时按封顶价格执行。'
+      };
+    },
+    pkgprice: function (p) {
+      var isFixed = p.settlePrice === '380.000';
+      return {
+        q: '套餐结算价是怎么确定的？',
+        label: '套餐结算价',
+        formula: isFixed ? '套餐结算价 = 双方约定固定价格' : '套餐结算价 = 保底用户结算价格',
+        values: chip(p.settlePrice, colorCls(p.settlePrice)) + '<em>元/MWh</em>' + (isFixed ? '' : '（保底）'),
+        chips: [p.settlePrice],
+        clause: '《福建电力市场零售交易实施细则（试行）》（闽电交市场〔2025〕77号）第二十七条（4月版结算示例引用）；具体见算例15：示例套餐按合同约定参数及封顶条件确定。'
+      };
+    },
+    cap1: function (p) {
+      return {
+        q: '电能量封顶价（P封顶1）怎么计算？',
+        label: '电能量封顶价（P封顶1）',
+        formula: 'P封顶1 = 电能量结算均价 ×（1 + 封顶价格系数）（4月算例口径）',
+        values: chip(p.cap1, 'v-t') + '<em>元/MWh</em> ≈ ' + chip('361.150', 'v-a') + ' ×（1 + ' + chip('5%', 'v-g') + '）',
+        chips: [p.cap1],
+        clause: '《福建电力市场零售交易实施细则（试行）》（闽电交市场〔2025〕77号）第二十八条：套餐电能量封顶价格按全市场售电公司电能量结算均价乘以（1＋封顶价格系数）确定，示例系数取 5%。'
+      };
+    },
+    cap2: function (p) {
+      return {
+        q: '绿电环境价值封顶价（P封顶2）怎么计算？',
+        label: '绿电环境价值封顶价（P封顶2）',
+        formula: 'P封顶2 = 绿色电力环境价值结算均价 ×（1 + 传导系数）',
+        values: chip(p.cap2, 'v-p') + '<em>元/MWh</em> ≈ ' + chip('6.642', 'v-a2') + ' ×（1 + ' + chip('5%', 'v-g') + '）',
+        chips: [p.cap2],
+        clause: '《福建电力市场零售交易实施细则（试行）》（闽电交市场〔2025〕77号）第二十八条：绿色电力环境价值封顶价格按省内绿色电力环境价值结算均价乘以（1＋传导系数）确定；《福建省电力中长期市场交易实施细则（2026年修订版）》（闽电交市场〔2026〕11号）第八十一条。'
+      };
+    },
+    daxie: function (p) {
+      return {
+        q: '大写金额是怎么生成的？',
+        label: '大写金额',
+        formula: '大写金额 = 结算电费转换为中文大写',
+        values: chip(p.daxie, 'v-o') + ' ← ' + chip(p.cost, 'v-o') + '<em>元</em>',
+        chips: [p.cost],
+        clause: '依据：脱敏结算单的金额列示格式（非新增规则条款）。'
+      };
+    }
+  };
+
+  function addMsg(role, text) {
+    const wrap = document.createElement('div');
+    wrap.className = 'msg ' + role;
+
+    const av = document.createElement('div');
+    av.className = 'avatar';
+    av.textContent = role === 'assistant' ? '智' : '我';
+
+    const body = document.createElement('div');
+    body.className = 'msg-body';
+
+    const name = document.createElement('div');
+    name.className = 'msg-name';
+    name.textContent = role === 'assistant' ? '智问' : '我';
+
+    const bub = document.createElement('div');
+    bub.className = 'bubble';
+    bub.textContent = text;
+
+    body.appendChild(name);
+    body.appendChild(bub);
+    wrap.appendChild(av);
+    wrap.appendChild(body);
+    thread.appendChild(wrap);
+    thread.scrollTop = thread.scrollHeight;
+  }
+
+  function addCalcMsg(calc) {
+    const wrap = document.createElement('div');
+    wrap.className = 'msg assistant calc';
+
+    const av = document.createElement('div');
+    av.className = 'avatar';
+    av.textContent = '智';
+
+    const body = document.createElement('div');
+    body.className = 'msg-body';
+
+    const name = document.createElement('div');
+    name.className = 'msg-name';
+    name.textContent = '智问';
+
+    const bub = document.createElement('div');
+    bub.className = 'bubble';
+    bub.innerHTML =
+      '<div class="calc-card">' +
+        '<div class="cc-label">' + esc(calc.label) + '</div>' +
+        '<div class="cc-formula">' + esc(calc.formula) + '</div>' +
+        '<div class="cc-values">' + calc.values + '</div>' +
+        '' + traceHTML(calc) +
+      '</div>';
+
+    body.appendChild(name);
+    body.appendChild(bub);
+    wrap.appendChild(av);
+    wrap.appendChild(body);
+    thread.appendChild(wrap);
+    thread.scrollTop = thread.scrollHeight;
+  }
+
+  function renderSubjectBody(p) {
+    const tb = document.getElementById('subjectBody');
+    if (!tb) return;
+    tb.innerHTML = '';
+    p.subjectsMeta.forEach(function (s, i) {
+      const tr = document.createElement('tr');
+      tr.setAttribute('data-row', i);
+      const lvl = s.level || 1;
+      tr.className = 'lv' + lvl;
+      const ind = (lvl - 1) * 16;
+      tr.innerHTML =
+        '<td class="code">' + esc(s.code) + '</td>' +
+        '<td class="subj"><span class="subj-in lv' + lvl + '" style="margin-left:' + ind + 'px">' + esc(s.name) + '</span></td>' +
+        '<td class="center empty">/</td>' +
+        '<td class="num"><span class="val v-b calc-link" data-calc="qty" data-kind="qty" data-val="' + p.elec + '">' + p.elec + '</span></td>' +
+        '<td class="num"><span class="val v-t calc-link" data-kind="price" data-calc="price" data-val="' + p.price + '" data-price="' + p.price + '">' + p.price + '</span></td>' +
+        '<td class="num"><span class="val v-o calc-link" data-kind="fee" data-calc="fee" data-val="' + p.cost + '" data-qty="' + p.elec + '" data-price="' + p.price + '" data-fee="' + p.cost + '">' + p.cost + '</span></td>' +
+        '<td></td>';
+      tb.appendChild(tr);
+    });
+  }
+
+  function clearChips() {
+    document.querySelectorAll('.statement-col .chip').forEach(function (n) { n.classList.remove('chip'); });
+  }
+
+  /* 按行点亮：只点亮该科目行自己的电量/电价/电费，父子科目无数量关系时不跨行 */
+  function highlightRow(row) {
+    clearChips();
+    if (row) row.querySelectorAll('.val').forEach(function (n) { n.classList.add('chip'); });
+  }
+
+  /* 按元素/选择器点亮（套餐级公式） */
+  function highlightSel(list) {
+    clearChips();
+    list.forEach(function (sel) {
+      if (typeof sel === 'string') {
+        document.querySelectorAll('.statement-col ' + sel).forEach(function (n) { n.classList.add('chip'); });
+      } else if (sel) {
+        sel.classList.add('chip');
+      }
+    });
+  }
+
+  function explain(id, el) {
+    const p = PACKAGES[current];
+    let calc;
+    if (id === 'fee') {
+      const row = el && el.closest('tr');
+      const qty = (el && el.dataset.qty) || p.elec;
+      const prc = (el && el.dataset.price) || p.price;
+      const fee = (el && el.dataset.fee) || p.cost;
+      calc = {
+        q: '结算电费是怎么计算出来的？',
+        label: '结算电费',
+        formula: '结算电费 = 结算电量 × 结算电价/均价（演示结果保留至分）',
+        values: chip(fee, 'v-o') + '<em>元</em> = ' + chip(qty, 'v-b') + '<em>MWh</em> × ' + chip(prc, 'v-t') + '<em>元/MWh</em>',
+        clause: '《福建电力市场零售交易实施细则（试行）》（闽电交市场〔2025〕77号）第二十七条、第四十八条：零售用户的电能量结算电费，按结算电量与套餐结算电价（均价）计算。'
+      };
+      addMsg('user', calc.q);
+      addCalcMsg(calc);
+      highlightRow(row);
+      return;
+    }
+
+    const fn = CALCS[id];
+    if (!fn) return;
+    calc = fn(p);
+    addMsg('user', calc.q);
+    addCalcMsg(calc);
+
+    if (id === 'price') {
+      highlightSel([el, '[data-calc="pkgprice"]', '[data-calc="cap1"]']);
+    } else if (id === 'daxie') {
+      highlightSel([el, '[data-bind="cost"]']);
+    } else {
+      highlightSel([el]);
+    }
+  }
+
+  function answer(text) {
+    const p = PACKAGES[current];
+    const t = text || '';
+    for (const f of p.faqs) {
+      if ((f.keys || []).some(k => t.includes(k))) return f.a;
+    }
+    return '这个问题我还在学习中～ 您可以点击上方「常用问题」，快速了解本张结算单的结算依据。';
+  }
+
+  function ask(q, a) {
+    clearChips();
+    addMsg('user', q);
+    addMsg('assistant', a);
+  }
+
+  function renderFaq(p) {
+    faqList.innerHTML = '';
+    p.faqs.forEach((f, i) => {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'faq-item';
+      btn.innerHTML =
+        '<span class="faq-no">' + String(i + 1).padStart(2, '0') + '</span>' +
+        '<span class="faq-q">' + esc(f.q) + '</span>' +
+        '<span class="faq-arrow">›</span>';
+      btn.addEventListener('click', () => ask(f.q, f.a));
+      faqList.appendChild(btn);
+    });
+  }
+
+  function bind(p) {
+    document.querySelectorAll('[data-bind]').forEach(el => {
+      const k = el.dataset.bind;
+      if (k in p) el.textContent = p[k];
+    });
+  }
+
+  function renderPriceCards(p) {
+    const list = document.getElementById('priceList');
+    if (!list) return;
+    const visible = [PRICE_DEFS[priceOffset], PRICE_DEFS[(priceOffset + 1) % PRICE_DEFS.length]];
+    list.innerHTML = visible.map(function (def) {
+      const val = p[def.key];
+      const calc = def.key === 'settlePrice' ? 'pkgprice' : (def.key === 'cap1' ? 'cap1' : 'cap2');
+      const tone = def.key === 'settlePrice' ? 'tone-blue' : (def.key === 'cap1' ? 'tone-aqua' : 'tone-lime');
+      return '<div class="pc-card ' + tone + '">' +
+        '<div class="pc-icon">¥</div>' +
+        '<div class="pc-info">' +
+          '<div class="pc-k">' + def.label + '</div>' +
+          '<div class="pc-v"><span class="val calc-link" data-calc="' + calc + '" data-val="' + val + '">' + val + '</span><em>元/MWh</em></div>' +
+        '</div>' +
+      '</div>';
+    }).join('');
+  }
+
+  function render(key) {
+    current = key;
+    const p = PACKAGES[key];
+    const md = MONTH_DATA[currentMonth][key] || MONTH_DATA['2026年08月'][key];
+    p.month = currentMonth;
+    p.elec = md.qty;
+    p.cost = md.fee;
+    p.daxie = md.daxie;
+
+    document.querySelectorAll('#idSwitch .pkg-tab').forEach(b => b.classList.toggle('active', b.dataset.id === 'user'));
+
+    bind(p);
+    renderFaq(p);
+    renderSubjectBody(p);
+    renderPriceCards(p);
+    clearChips();
+    const gv = document.getElementById('greenView');
+    if (gv) gv.innerHTML = renderGreen('user');
+
+    const sp = document.querySelector('[data-bind="settlePrice"]');
+    if (sp) {
+      sp.className = 'val calc-link ' + colorCls(p.settlePrice);
+      sp.dataset.val = p.settlePrice;
+    }
+
+    document.querySelectorAll('[data-bind="elec"]').forEach(function (n) { n.dataset.val = p.elec; });
+    const t1cost = document.querySelector('[data-bind="cost"]');
+    if (t1cost) t1cost.dataset.val = p.cost;
+    const t1daxie = document.querySelector('[data-bind="daxie"]');
+    if (t1daxie) t1daxie.dataset.val = p.cost;
+
+    document.getElementById('stmtTitle').textContent = '福建电力交易中心有限公司' + currentMonth + '交易结算单';
+    document.getElementById('stmtNo').textContent = '结算单编号：FJPX-2026-' + currentMonth.slice(5, 7) + '-xxxxxxxx';
+    const ms = document.getElementById('monthSelect');
+    if (ms) ms.value = currentMonth;
+    const ps = document.getElementById('pkgSelect');
+    if (ps) ps.value = current;
+
+    thread.innerHTML = '';
+    addMsg('assistant', '您好，我是智问。已为您加载' + currentMonth + '结算单。点击结算单中的数字即可查看对应公式与条款依据；也可以点击「常用问题」或直接输入问题。');
+    const m = Number(currentMonth.slice(5, 7));
+    document.getElementById('genDate').textContent = '生成日期（示例）：2026年' + String(m+1).padStart(2,'0') + '月02日';
+    selectedElement = null; refreshContext();
+  }
+
+  document.getElementById('pkgSelect').addEventListener('change', function (e) {
+    render(e.target.value);
+  });
+
+  let toastTimer = null;
+  function showToast(msg) {
+    const t = document.getElementById('toast');
+    if (!t) return;
+    t.textContent = msg;
+    t.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => t.classList.remove('show'), 2200);
+  }
+
+  /* ---------- 发电企业 / 售电公司结算单 ---------- */
+  const ALT_USERS = {
+    gen: {
+      no: 'FJPX-2026-08-xxxxxx',
+      date: '2026年09月02日',
+      title: '福建电力交易中心有限公司2026年08月交易结算单',
+      subject: 'xxxxxxxxx：',
+      t1: {
+        head: ['期间', '上网电量', '结算电量', '合同电量', '偏差电量', '结算电费'],
+        rows: '<tr><td class="center strong">本月</td><td class="num">1175.240</td><td class="num">1175.240</td><td class="num">1518.290</td><td class="num">-343.050</td><td class="num"><span class="alt-calc" data-alt="gen-total" data-row="gen-sum" data-f="fee">525763.71</span></td></tr>' +
+          '<tr><td class="center strong">大写金额</td><td class="num" colspan="5">伍拾贰万伍仟柒佰陆拾叁圆柒角壹分</td></tr>'
+      },
+      t2: [
+        { lv: 1, code: '01', name: '电量清分' },
+        { lv: 2, code: '0101', name: '中长期交易' },
+        { lv: 3, code: '0101020100', name: '电力直接交易(电网代理)', plan: '815.923', qty: '815.923', price: '392.817', fee: '320508.53' },
+        { lv: 3, code: '0101020300', name: '电力直接交易', plan: '702.367', qty: '702.367', price: '475.327', fee: '333854.01' },
+        { lv: 2, code: '0102', name: '现货交易' },
+        { lv: 3, code: '0102020301', name: '实时偏差', plan: '/', qty: '-343.050', price: '340.840', fee: '-116925.30' },
+        { lv: 3, code: '0102020302', name: '调平电量', plan: '/', qty: '0.000', price: '357.844', fee: '0.00' },
+        { lv: 1, code: '02', name: '权益凭证类交易及容量、分摊、补偿费用清分' },
+        { lv: 2, code: '0202010300', name: '启动成本补偿费用分摊', plan: '/', qty: '/', price: '/', fee: '-62.25', note: '2026年8月机组启动补偿费用分摊-预估' },
+        { lv: 2, code: '0202010300', name: '启动成本补偿费用分摊', plan: '/', qty: '/', price: '/', fee: '0.00', note: '2026年7月机组启动补偿费用分摊-退补' },
+        { lv: 2, code: '0202010700', name: '特殊机组补偿费用分摊', plan: '/', qty: '/', price: '/', fee: '-479.86', note: '2026年8月特殊机组费用补偿分摊' },
+        { lv: 2, code: '0202010800', name: '调频机会成本补偿费用分摊', plan: '/', qty: '/', price: '/', fee: '-987.85', note: '2026年8月调频机会成本补偿费用分摊' },
+        { lv: 2, code: '0202020400', name: '不平衡资金清算费用', plan: '/', qty: '/', price: '/', fee: '0.00', note: '2026年07月不平衡费用清算-省间实际' },
+        { lv: 2, code: '0202020400', name: '不平衡资金清算费用', plan: '/', qty: '/', price: '/', fee: '-9.04', note: '2026年07月不平衡费用清算-省内退补' },
+        { lv: 2, code: '0202020400', name: '不平衡资金清算费用', plan: '/', qty: '/', price: '/', fee: '-5162.65', note: '2026年08月不平衡费用清算-省内预估' },
+        { lv: 2, code: '0204040100', name: '中长期超额获利回收费用', plan: '/', qty: '/', price: '/', fee: '-8810.21', note: '2026年8月超缺额回收费用' },
+        { lv: 2, code: '0204040200', name: '中长期缺额获利回收费用', plan: '/', qty: '/', price: '/', fee: '-252.29', note: '2026年8月超缺额回收费用' },
+        { lv: 2, code: '0204040400', name: '市场调节类返还费用', plan: '/', qty: '/', price: '/', fee: '4090.62', note: '2026年8月市场调节类费用返还-预估' },
+        { lv: 2, code: '0204040400', name: '市场调节类返还费用', plan: '/', qty: '/', price: '/', fee: '0.00', note: '2026年7月市场调节类费用返还-退补' },
+        { total: ['1518.290', '1175.240', '/', '525763.71'], totalCalc: 'gen-total' }
+      ]
+    },
+    retailer: {
+      no: 'FJPX-2026-08-xxxxxx',
+      date: '2026年09月02日',
+      title: '福建电力交易中心有限公司2026年08月交易结算单',
+      subject: 'xxxxxxxx：',
+      t1: {
+        head: ['期间', '购电侧/售电侧', '结算电量', '合同电量', '偏差电量', '售电公司收益'],
+        rows: '<tr><td class="center strong" rowspan="2">本月</td><td class="center strong">购电侧</td><td class="num">14818.818</td><td class="num">13143.445</td><td class="num">1675.373</td><td class="num" rowspan="2"><span class="alt-calc" data-alt="ret-income" data-row="ret-sum" data-f="fee">77380.66</span></td></tr>' +
+          '<tr><td class="center strong">售电侧</td><td class="num">14818.818</td><td class="center empty">/</td><td class="center empty">/</td></tr>' +
+          '<tr><td class="center strong">大写金额</td><td class="num" colspan="5">柒万柒仟叁佰捌拾圆陆角陆分</td></tr>'
+      },
+      t2: [
+        { section: '购电侧' },
+        { lv: 1, code: '01', name: '电能清分', plan: '13143.445', qty: '14818.818', price: '364.580', fee: '5402647.68' },
+        { lv: 2, code: '0101', name: '中长期交易', plan: '13143.445', qty: '13143.445', price: '373.685', fee: '4911510.15' },
+        { lv: 3, code: '0101020300', name: '电力直接交易', plan: '18716.604', qty: '18716.604', price: '387.655', fee: '7255580.83' },
+        { lv: 3, code: '0101050101', name: '用户侧市场化合同转让', plan: '-5573.159', qty: '-5573.159', price: '420.600', fee: '-2344070.68' },
+        { lv: 2, code: '0102', name: '现货交易', plan: '/', qty: '1675.373', price: '293.151', fee: '491137.53' },
+        { lv: 3, code: '0102020301', name: '实时偏差', plan: '/', qty: '1676.745', price: '293.204', fee: '491628.49' },
+        { lv: 3, code: '0102020302', name: '调平电量', plan: '/', qty: '-1.372', price: '357.844', fee: '-490.96' },
+        { lv: 1, code: '02', name: '权益凭证类交易及容量、分摊、补偿费用清分', plan: '/', qty: '/', price: '/', fee: '57135.48' },
+        { lv: 2, code: '0202', name: '市场运营费用', plan: '/', qty: '/', price: '/', fee: '75320.41' },
+        { lv: 3, code: '0202010300', name: '启动成本补偿分摊', plan: '/', qty: '/', price: '/', fee: '784.90', note: '2026年8月机组启动补偿费用分摊-预估' },
+        { lv: 3, code: '0202010300', name: '启动成本补偿分摊', plan: '/', qty: '/', price: '/', fee: '-0.13', note: '2026年7月机组启动补偿费用分摊-退补' },
+        { lv: 3, code: '0202020400', name: '不平衡资金清算费用', plan: '/', qty: '/', price: '/', fee: '85.84', note: '2026年7月电力市场不平衡资金清算差额费用' },
+        { lv: 3, code: '0202020400', name: '不平衡资金清算费用', plan: '/', qty: '/', price: '/', fee: '74449.80', note: '2026年8月电力市场不平衡资金清算预分配费用' },
+        { lv: 2, code: '0204', name: '偏差费用', plan: '/', qty: '/', price: '/', fee: '-18184.93' },
+        { lv: 3, code: '0204040100', name: '中长期超额获利回收费用', plan: '/', qty: '/', price: '/', fee: '344.38' },
+        { lv: 3, code: '0204040200', name: '中长期缺额获利回收费用', plan: '/', qty: '/', price: '/', fee: '20080.01' },
+        { lv: 3, code: '0204040400', name: '市场调节类返还费用', plan: '/', qty: '/', price: '/', fee: '-38609.32', note: '2026年8月市场调节类费用返还-预估' },
+        { total: ['13143.445', '14818.818', '368.436', '5459783.16'], totalCalc: 'ret-buy-total' },
+        { section: '售电侧' },
+        { lv: 1, code: '01', name: '电能清分', plan: '/', qty: '14818.818', price: '373.658', fee: '5537163.82' },
+        { lv: 2, code: '0101', name: '中长期交易', plan: '/', qty: '14818.818', price: '373.658', fee: '5537163.82' },
+        { lv: 3, code: '0101020301', name: '零售电能量交易(固定价格套餐)', plan: '/', qty: '485.683', price: '383.000', fee: '186016.59' },
+        { lv: 3, code: '0101020302', name: '零售电能量交易(市场均价+服务费套餐)', plan: '/', qty: '14333.135', price: '373.341', fee: '5351147.23' },
+        { lv: 1, code: '02', name: '权益凭证类交易及容量、分摊、补偿费用清分', plan: '/', qty: '/', price: '/', fee: '0.00' },
+        { total: ['/', '14818.818', '373.658', '5537163.82'], totalCalc: 'ret-sell-total' }
+      ]
+    }
+  };
+
+  let ALT_CELLS = {};
+
+  function feeExplain(r) {
+    const note = r.note || '';
+    const name = r.name || '';
+    let desc = '按分摊/补偿规则计算';
+    let clause = '《福建电力市场现货交易实施细则（2026年修订版）》第八十六条及《电力市场计量结算基本规则》（发改能源规〔2025〕976号）关于分摊、补偿费用结算的规定。';
+    if (note.indexOf('不平衡资金') >= 0 || name.indexOf('不平衡') >= 0) {
+      if (note.indexOf('省间') >= 0) desc = '省间电力市场不平衡资金清算（实际）分摊';
+      else if (note.indexOf('省内') >= 0 && note.indexOf('退补') >= 0) desc = '省内不平衡资金清算的退补调整（按原发生月份规则追补/退还）';
+      else if (note.indexOf('省内') >= 0 && note.indexOf('预估') >= 0) desc = '省内不平衡资金清算的预估分摊（按实际清算多退少补）';
+      else if (note.indexOf('差额') >= 0) desc = '电力市场不平衡资金清算差额费用';
+      else if (note.indexOf('预分配') >= 0) desc = '电力市场不平衡资金清算预分配费用（按实际清算多退少补）';
+      else desc = '不平衡资金清算分摊';
+      clause = '《电力市场计量结算基本规则》（发改能源规〔2025〕976号）及《福建电力市场现货交易实施细则（2026年修订版）》关于不平衡资金清算的规定。';
+    } else if (note.indexOf('启动') >= 0 || name.indexOf('启动') >= 0) {
+      desc = note.indexOf('退补') >= 0 ? '机组启动补偿费用分摊的退补调整' : '机组启动成本补偿费用预估分摊';
+      clause = '《福建电力市场现货交易实施细则（2026年修订版）》第八十六条及辅助服务交易规则关于机组启动成本补偿费用分摊的规定。';
+    } else if (name.indexOf('特殊机组') >= 0) {
+      desc = '特殊机组补偿费用按规则分摊';
+      clause = '《福建电力市场现货交易实施细则（2026年修订版）》第八十六条及辅助服务交易规则关于特殊机组补偿费用分摊的规定。';
+    } else if (name.indexOf('调频') >= 0) {
+      desc = '调频辅助服务机会成本补偿费用分摊';
+      clause = '《福建电力市场现货交易实施细则（2026年修订版）》第八十六条及辅助服务交易规则关于调频机会成本补偿费用分摊的规定。';
+    } else if (name.indexOf('超额') >= 0) {
+      desc = '中长期合同超额获利部分按规则回收';
+      clause = '《福建电力市场结算示例及说明》（2026年4月版）算例9（发电侧）或11（用电侧），主体方向和分时计算口径不同。原规则见现货细则第八十六条（十）。';
+    } else if (name.indexOf('缺额') >= 0) {
+      desc = '中长期合同缺额获利部分按规则回收';
+      clause = '《福建电力市场结算示例及说明》（2026年4月版）算例8（发电侧）或10（用电侧），主体方向和分时计算口径不同。原规则见现货细则第八十六条（十）。';
+    } else if (note.indexOf('市场调节') >= 0 || name.indexOf('市场调节') >= 0) {
+      desc = note.indexOf('退补') >= 0 ? '市场调节类费用返还的退补调整' : '市场调节类费用返还（预估）';
+      clause = '《福建电力市场现货交易实施细则（2026年修订版）》第八十六条（十）：市场调节类费用按发用两侧各50%比例返还。';
+    }
+    return { formula: desc, clause: clause };
+  }
+
+  function altCellCalc(r, f) {
+    let clause = '《福建电力市场现货交易实施细则（2026年修订版）》（调计〔2026〕45号）第八十六条：电能量按日清分、月度调平电量规则结算。';
+    if (r.name && r.name.indexOf('调平') >= 0) {
+      clause = '《福建电力市场现货交易实施细则（2026年修订版）》第八十六条（九）：月度调平电量按当月所有时段现货实时市场加权平均价结算。';
+    } else if (r.name && r.name.indexOf('零售电能量') >= 0) {
+      clause = '《福建电力市场零售交易实施细则（试行）》（闽电交市场〔2025〕77号）第二十七、四十八条：零售用户结算电费 = 套餐结算电价 × 实际用电量。';
+    }
+    if (f === 'fee') {
+      if (r.qty && r.price && r.qty !== '/' && r.price !== '/') {
+        return {
+          label: r.name + ' · 结算电费',
+          formula: '结算电费以分时/明细费用汇总为准；展示均价可用于近似验算',
+          values: '<span class="val chip v-b">' + r.qty + ' MWh</span> × <span class="val chip v-t">' + r.price + ' 元/MWh</span> ≈ <span class="val chip v-o">' + r.fee + ' 元（列示）</span>',
+          detail: '按展示值相乘：' + (Number(r.qty)*Number(r.price)).toFixed(2) + ' 元；与列示金额差 ' + (Number(r.fee)-Number(r.qty)*Number(r.price)).toFixed(2) + ' 元。展示精度或分时汇总可能造成差异；不能据此认定结算错误。',
+          clause: clause
+        };
+      }
+      const ex = feeExplain(r);
+      return {
+        label: r.name + (r.note ? ' · ' + r.note : ' · 结算电费'),
+        formula: ex.formula,
+        detail: '该费用仅有月度列示结果，缺少分摊基数、分摊比例或原时段数据，本原型不反推精确计算过程。',
+        values: '<span class="val chip v-o">' + r.fee + ' 元</span>',
+        clause: ex.clause
+      };
+    }
+    if (f === 'qty') {
+      return { label: r.name + ' · 结算电量', formula: '结算电量按计量数据及交易规则确定', values: '<span class="val chip v-b">' + r.qty + ' MWh</span>', clause: clause };
+    }
+    if (f === 'price') {
+      return { label: r.name + ' · 结算电价/均价', formula: Number(r.qty) === 0 ? '结算量为零，列示价格不应通过电费 ÷ 0 反推' : '结算电价/均价 = 结算电费 ÷ 结算电量（展示精度下近似）', values: Number(r.qty) === 0 ? chip(r.price, 'v-t') + ' 元/MWh（列示价）' : chip(r.fee, 'v-o') + ' ÷ ' + chip(r.qty, 'v-b') + ' ≈ ' + chip(r.price, 'v-t') + ' 元/MWh', clause: clause };
+    }
+    return { label: r.name + ' · 分月交易计划电量', formula: '按月度交易计划确定', values: '<span class="val chip v-b">' + r.plan + ' MWh</span>', clause: clause };
+  }
+
+  function altRows2(list, key) {
+    let html = '';
+    let idx = 0;
+    list.forEach(function (r) {
+      if (r.section) {
+        html += '<tr class="section"><td colspan="7" class="center strong">' + r.section + '</td></tr>';
+        return;
+      }
+      if (r.total) {
+        const tid = key + '-total-' + idx;
+        const fields = ['plan', 'qty', 'price', 'fee'];
+        const names = { plan: '交易计划电量', qty: '结算电量', price: '结算电价/均价', fee: '结算电费' };
+        const classes = { plan: 'v-b', qty: 'v-b', price: 'v-t', fee: 'v-o' };
+        const cells = [0, 1, 2, 3].map(function (i) {
+          const f = fields[i];
+          const v = r.total[i];
+          if (v === undefined || v === '' || v === '/') return '<td class="num empty">' + v + '</td>';
+          const id = tid + '-' + f;
+          ALT_CELLS[id] = {
+            label: (r.totalCalc === 'ret-buy-total' ? '购电侧' : r.totalCalc === 'ret-sell-total' ? '售电侧' : '发电侧') + '合计 · ' + names[f],
+            formula: f === 'price' ? '结算均价 = 合计费用 ÷ 合计结算电量（非科目均价简单相加）' : f === 'fee' ? '合计 = 同层级费用汇总（不重复累加父子科目）' : '按结算口径汇总，不重复累加父子科目',
+            values: f === 'fee' && ALT_CALCS[r.totalCalc] ? ALT_CALCS[r.totalCalc].values : f === 'price' ? chip(r.total[3], 'v-o') + ' ÷ ' + chip(r.total[1], 'v-b') + ' ≈ ' + chip(v, 'v-t') : '<span class="val chip ' + classes[f] + '">' + v + '</span>',
+            clause: '《福建电力市场现货交易实施细则（2026年修订版）》第八十六条。'
+          };
+          return '<td class="num"><span class="alt-calc" data-alt="' + id + '" data-row="' + tid + '" data-f="' + f + '">' + v + '</span></td>';
+        }).join('');
+        html += '<tr class="total"><td colspan="2" class="center strong">合计</td>' + cells + '<td class="center empty">/</td></tr>';
+        idx++;
+        return;
+      }
+      const lv = r.lv || 1;
+      const ind = (lv - 1) * 16;
+      const rowId = key + '-' + idx;
+      const cell = function (v, f) {
+        if (v === undefined || v === '') return '<td class="num"></td>';
+        if (v === '/') return '<td class="num empty">/</td>';
+        const id = rowId + '-' + f;
+        ALT_CELLS[id] = altCellCalc(r, f);
+        return '<td class="num"><span class="alt-calc" data-alt="' + id + '" data-row="' + rowId + '" data-f="' + f + '">' + v + '</span></td>';
+      };
+      html += '<tr class="lv' + lv + '"><td class="code">' + r.code + '</td>' +
+        '<td class="subj"><span class="subj-in lv' + lv + '" style="margin-left:' + ind + 'px">' + r.name + '</span></td>' +
+        cell(r.plan, 'plan') + cell(r.qty, 'qty') + cell(r.price, 'price') + cell(r.fee, 'fee') +
+        '<td class="note">' + (r.note || '') + '</td></tr>';
+      idx++;
+    });
+    return html;
+  }
+
+  function renderAlt(key) {
+    const d = ALT_USERS[key];
+    if (!d) return;
+    const el = document.getElementById('altView');
+    if (!el) return;
+    ALT_CELLS = {};
+    const heads2 = ['结算科目编码', '结算科目', '分月交易计划电量', '结算电量', '结算电价/均价', '结算电费', '备注'];
+    el.innerHTML =
+      '<h1 class="stmt-title">' + d.title + '</h1>' +
+      '<div class="stmt-subject">' + d.subject + '</div>' +
+      '<div class="sec-head"><span class="sec-title">结算汇总</span><span class="sec-unit">单位：兆瓦时、元</span></div>' +
+      '<table class="tbl alt-t1 summary-tbl"><colgroup><col style="width:13%;"><col style="width:17%;"><col style="width:17%;"><col style="width:16%;"><col style="width:16%;"><col style="width:21%;"></colgroup>' +
+        '<thead><tr>' + d.t1.head.map(function (h) { return '<th>' + h + '</th>'; }).join('') + '</tr></thead>' +
+        '<tbody>' + d.t1.rows + '</tbody></table>' +
+      '<div class="sec-head"><span class="sec-title">结算科目明细</span><span class="sec-unit">单位：兆瓦时、元/兆瓦时、元</span></div>' +
+      '<table class="tbl subj-tbl alt-t2"><colgroup><col style="width:12%;"><col style="width:28%;"><col style="width:14%;"><col style="width:11%;"><col style="width:12%;"><col style="width:11%;"><col style="width:12%;"></colgroup>' +
+        '<thead><tr>' + heads2.map(function (h) { return '<th>' + h + '</th>'; }).join('') + '</tr></thead>' +
+        '<tbody>' + altRows2(d.t2, key) + '</tbody></table>' +
+        renderGreen(key) +
+        (key === 'retailer' ? '<div class="stmt-note">注：1. 结算均价为结算电费除以结算电量得出，展示均价可能经过舍入；实际开票以结算电费为准。2. 汇总表中“结算电量”等于明细表中“电能清分”与“退补”科目结算电量之和。3. 汇总表中“售电公司收益”为售电侧合计结算电费减购电侧合计结算电费。</div>' : '');
+  }
+
+  const ALT_CALCS = {
+    'gen-total': {
+      label: '结算电费（发电企业）',
+      formula: '结算电费 = 中长期合同电费 + 现货偏差及调平电费 + 其他分摊补偿净额',
+      values: '<span class="val chip v-b">654,362.54 元</span> − <span class="val chip v-t">116,925.30 元</span> − <span class="val chip v-v">11,673.53 元</span> = <span class="val chip v-o">525,763.71 元</span>',
+      clause: '《福建电力市场现货交易实施细则（2026年修订版）》第八十六条：电能量结算总电费 = 中长期合同电费 + 实时现货偏差电费。'
+    },
+    'ret-buy-total': {
+      label: '购电侧合计（批发市场结算费用）',
+      formula: '购电侧合计 = 电能清分（已含中长期及现货）+ 权益凭证、容量及分摊补偿费用',
+      values: '<span class="val chip v-b">5,402,647.68</span> + <span class="val chip v-t">57,135.48</span> = <span class="val chip v-o">5,459,783.16 元</span>',
+      clause: '《福建电力市场现货交易实施细则（2026年修订版）》第八十六条（六）：批发市场结算费用根据中长期、现货和辅助服务交易规则计算。'
+    },
+    'ret-sell-total': {
+      label: '售电侧合计（零售市场结算费用）',
+      formula: '售电侧合计 = 其代理的所有零售用户市场化结算费用之和',
+      values: '<span class="val chip v-b">186,016.59</span> + <span class="val chip v-t">5,351,147.23</span> = <span class="val chip v-o">5,537,163.82 元</span>',
+      clause: '《福建电力市场零售交易实施细则（试行）》（闽电交市场〔2025〕77号）第二十七、四十八条：零售用户结算电费 = 套餐结算电价 × 实际用电量。'
+    },
+    'ret-income': {
+      label: '售电公司收益',
+      formula: '售电公司收益 = 零售市场结算费用（售电侧合计）− 批发市场结算费用（购电侧合计）',
+      values: '<span class="val chip v-t">5,537,163.82</span> − <span class="val chip v-b">5,459,783.16</span> = <span class="val chip v-o">77,380.66 元</span>',
+      clause: '算例17：售电公司收益 = 零售侧总售出电费 − 批发侧总购电费；依据《福建电力市场现货交易实施细则（2026年修订版）》第八十六条（六）及《福建电力市场零售交易实施细则（试行）》（闽电交市场〔2025〕77号）第二十七、四十八条。'
+    }
+  };
+
+  function highlightAltRow(rowId) {
+    document.querySelectorAll('#altView .alt-calc').forEach(function (n) {
+      n.classList.remove('chip', 'v-b', 'v-t', 'v-o');
+    });
+    document.querySelectorAll('#altView .alt-calc[data-row="' + rowId + '"]').forEach(function (n) {
+      const f = n.dataset.f;
+      const cls = f === 'fee' ? 'v-o' : (f === 'price' ? 'v-t' : 'v-b');
+      n.classList.add('chip', cls);
+    });
+  }
+
+  document.addEventListener('click', function (e) {
+    const el = e.target.closest('.alt-calc');
+    if (!el) return;
+    const c = ALT_CELLS[el.dataset.alt] || ALT_CALCS[el.dataset.alt];
+    if (c) addCalcMsg(c);
+    if (el.dataset.row) highlightAltRow(el.dataset.row);
+  });
+
+  const ALT_FAQS = {
+    gen: [
+      { q: '发电企业结算电费由哪些科目构成？', a: '结算电费由电量清分（含中长期及现货、调平）和其他分摊补偿费用构成。本单中长期合计 654,362.54 元，现货实时偏差 -116,925.30 元，分摊补偿等合计 -11,673.53 元，最终结算电费 525,763.71 元。' },
+      { q: '上网电量与结算电量有什么区别？', a: '上网电量为机组实际上网电量；结算电量为参与结算的电量。本单两者均为 1,175.240 MWh，合同电量 1,518.290 MWh，偏差电量 -343.050 MWh。' },
+      { q: '偏差电量为什么是负数？', a: '偏差电量 = 结算电量 − 合同电量 = 1,175.240 − 1,518.290 = -343.050 MWh，表示实际结算电量小于合同电量。' },
+      { q: '中长期超额/缺额回收费用是什么？', a: '对中长期合同超额或欠额获利进行回收的费用科目。本单中长期超额获利回收 -8,810.21 元、缺额获利回收 -252.29 元。' },
+      { q: '现货交易如何结算？', a: '分时现货偏差费用按规则汇总。本单实时偏差 -343.050 MWh，列示均价340.840 元/MWh，列示电费 -116,925.30 元；仅用展示均价相乘是近似验算。' }
+    ],
+    retailer: [
+      { q: '售电公司收益怎么计算？', a: '依据算例17：售电公司收益 = 零售侧总售出电费（售电侧合计 5,537,163.82）− 批发侧总购电费（购电侧合计 5,459,783.16）= 77,380.66 元；对应《福建电力市场现货交易实施细则（2026年修订版）》第八十六条（六）及《福建电力市场零售交易实施细则（试行）》（闽电交市场〔2025〕77号）第二十七、四十八条。' },
+      { q: '购电侧与售电侧分别包括什么？', a: '购电侧为售电公司从批发市场购电的结算（中长期、现货、分摊补偿等，合计 5,459,783.16 元）；售电侧为代理零售用户的零售结算（合计 5,537,163.82 元）。' },
+      { q: '零售套餐结算价格怎么确定？', a: '按零售合同约定的套餐结算参数执行，零售用户结算费用 = 套餐结算电价 × 实际用电量（《福建电力市场零售交易实施细则（试行）》第二十七、四十八条）。本单零售侧含固定价格套餐 485.683 MWh、市场均价+服务费套餐 14,333.135 MWh。' },
+      { q: '零售用户的偏差电量如何处理？', a: '零售用户按实际用电量结算，偏差由售电公司在批发市场承担；本单购电侧偏差电量 1,675.373 MWh。' },
+      { q: '保底零售套餐如何结算？', a: '保底零售套餐按保底价格及封顶规则结算，具体参照细则零售套餐章节执行。' }
+    ]
+  };
+
+  function renderAltFaqs(key) {
+    const list = document.getElementById('faqList');
+    if (!list) return;
+    list.innerHTML = '';
+    (ALT_FAQS[key] || []).forEach(function (f, i) {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'faq-item';
+      btn.innerHTML =
+        '<span class="faq-no">' + String(i + 1).padStart(2, '0') + '</span>' +
+        '<span class="faq-q">' + esc(f.q) + '</span>' +
+        '<span class="faq-arrow">›</span>';
+      btn.addEventListener('click', function () { ask(f.q, f.a); });
+      list.appendChild(btn);
+    });
+  }
+
+  /* ---------- 绿色电力环境价值结算 ---------- */
+  const GREEN_CLAUSE = '《福建省电力中长期市场交易实施细则（2026年修订版）》（闽电交市场〔2026〕11号）第八十一条；《福建电力市场零售交易实施细则（试行）》（闽电交市场〔2025〕77号）第二十八条。';
+
+  const GREEN_DATA = {
+    user: {
+      rows: [
+        { name: '绿色电力交易（售电公司B）', contract: '48.000', grid: '42.600', use: '50.000', qty: '42.000', price: '6.300', fee: '264.60' }
+      ],
+      total: { qty: '42.000', fee: '264.60' }
+    },
+    gen: {
+      rows: [
+        { name: '绿色电力交易（售电公司B-零售用户C）', contract: '48.000', grid: '42.600', use: '50.000', qty: '42.000', price: '7.000', fee: '294.00' },
+        { name: '绿色电力交易（批发用户D）', contract: '32.000', grid: '28.400', use: '26.000', qty: '26.000', price: '7.000', fee: '182.00' }
+      ],
+      total: { qty: '68.000', fee: '476.00' }
+    },
+    retailer: {
+      rows: [
+        { name: '绿色电力交易（电厂A-售电公司B购电侧）', contract: '48.000', grid: '42.600', use: '50.000', qty: '42.000', price: '7.000', fee: '294.00' },
+        { name: '绿色电力交易（售电公司B-零售用户C售电侧）', contract: '48.000', grid: '42.600', use: '50.000', qty: '42.000', price: '6.300', fee: '264.60' }
+      ],
+      total: null
+    }
+  };
+
+  function greenCalc(el) {
+    const kind = el.dataset.green;
+    const chip = function (txt, cls) { return '<span class="val chip ' + cls + '">' + txt + '</span>'; };
+    if (kind === 'qty') {
+      return {
+        label: '环境价值结算电量',
+        formula: '环境价值结算电量 = ⌊min(合同电量, 按合同比例分配上网电量, 用户用电量)⌋（MWh，取整）',
+        values: '⌊min(' + chip(el.dataset.contract + ' 合同', 'v-b') + ', ' + chip(el.dataset.grid + ' 分配上网', 'v-a') + ', ' + chip(el.dataset.use + ' 用电', 'v-v') + ')⌋ = ' + chip(el.textContent + ' MWh', 'v-b'),
+        clause: GREEN_CLAUSE
+      };
+    }
+    if (kind === 'price') {
+      return { label: '环境价值结算价格', formula: el.textContent === '6.300' ? '零售侧 = min(合同约定环境价值, 环境价值封顶价)' : '批发侧按环境价值合同价（算例取7元/MWh）', values: el.textContent === '6.300' ? 'min(7, 6 × 1.05) = ' + chip('6.300 元/MWh', 'v-t') : chip(el.textContent + ' 元/MWh', 'v-t'), clause: GREEN_CLAUSE };
+    }
+    if (kind === 'fee') {
+      return { label: '环境价值结算费用', formula: '环境价值结算费用 = 环境价值结算电量 × 结算价格', values: chip(el.dataset.qty + ' MWh', 'v-b') + ' × ' + chip(el.dataset.price + ' 元/MWh', 'v-t') + ' = ' + chip(el.dataset.fee + ' 元', 'v-o'), clause: GREEN_CLAUSE };
+    }
+    if (kind === 'tqty') {
+      return { label: '合计环境价值结算电量', formula: '合计环境价值结算电量 = 各绿色电力交易结算电量之和', values: chip(el.textContent + ' MWh', 'v-b'), clause: GREEN_CLAUSE };
+    }
+    if (kind === 'tfee') {
+      return { label: '合计环境价值结算费用', formula: '合计环境价值结算费用 = 各绿色电力交易环境价值结算费用之和', values: chip(el.textContent + ' 元', 'v-o'), clause: GREEN_CLAUSE };
+    }
+    return null;
+  }
+
+  function renderGreen(key) {
+    const d = GREEN_DATA[key];
+    if (!d) return '';
+    let rows = '';
+    d.rows.forEach(function (r, i) {
+      rows += '<tr><td class="subj"><span class="subj-in lv1">' + r.name + '</span></td>' +
+        '<td class="num"><span class="green-calc" data-green="qty" data-row="g' + i + '" data-f="qty" data-contract="' + r.contract + '" data-grid="' + r.grid + '" data-use="' + r.use + '">' + r.qty + '</span></td>' +
+        '<td class="num"><span class="green-calc" data-green="price" data-row="g' + i + '" data-f="price">' + r.price + '</span></td>' +
+        '<td class="num"><span class="green-calc" data-green="fee" data-row="g' + i + '" data-f="fee" data-qty="' + r.qty + '" data-price="' + r.price + '" data-fee="' + r.fee + '">' + r.fee + '</span></td></tr>';
+    });
+    if (d.total) rows += '<tr class="total"><td class="center strong">合计</td>' +
+      '<td class="num"><span class="green-calc" data-green="tqty" data-row="gt" data-f="qty">' + d.total.qty + '</span></td>' +
+      '<td class="center empty">/</td>' +
+      '<td class="num"><span class="green-calc" data-green="tfee" data-row="gt" data-f="fee">' + d.total.fee + '</span></td></tr>';
+    return '<div class="sec-head"><span class="sec-title">绿色电力环境价值结算（独立算例）</span><span class="sec-unit">单位：兆瓦时、元/兆瓦时、元</span></div>' +
+      '<table class="tbl green-tbl"><colgroup><col style="width:40%;"><col style="width:20%;"><col style="width:20%;"><col style="width:20%;"></colgroup>' +
+      '<thead><tr><th>结算科目</th><th>环境价值结算电量</th><th>结算价格</th><th>环境价值结算费用</th></tr></thead>' +
+      '<tbody>' + rows + '</tbody></table>' +
+      '<div class="stmt-note">注：本表引自2026年4月版算例22—23，独立于上方8月脱敏账单，不参与汇总；售电公司购、售两侧分别列示，不将两侧金额相加。</div>';
+  }
+
+  function highlightGreenRow(rowId) {
+    document.querySelectorAll('.green-calc').forEach(function (n) { n.classList.remove('chip', 'v-b', 'v-t', 'v-o'); });
+    document.querySelectorAll('.green-calc[data-row="' + rowId + '"]').forEach(function (n) {
+      const f = n.dataset.f;
+      const cls = f === 'fee' ? 'v-o' : (f === 'price' ? 'v-t' : 'v-b');
+      n.classList.add('chip', cls);
+    });
+  }
+
+  document.addEventListener('click', function (e) {
+    const el = e.target.closest('.green-calc');
+    if (!el) return;
+    const c = greenCalc(el);
+    if (c) addCalcMsg(c);
+    if (el.dataset.row) highlightGreenRow(el.dataset.row);
+  });
+
+  function setIdentity(id) {
+    activeIdentity = id;
+    selectedElement = null; clearChips(); thread.innerHTML = ''; input.value = '';
+    document.querySelectorAll('#idSwitch .pkg-tab').forEach(function (b) {
+      b.classList.toggle('active', b.dataset.id === id);
+    });
+    const pkg = document.querySelector('.pkg-card');
+    const retail = document.getElementById('retailView');
+    const alt = document.getElementById('altView');
+    const no = document.getElementById('stmtNo');
+    const date = document.getElementById('genDate');
+    if (id === 'user') {
+      if (retail) retail.style.display = '';
+      if (alt) alt.style.display = 'none';
+      if (pkg) pkg.style.display = '';
+      if (no) no.textContent = '结算单编号：FJPX-2026-08-xxxxxxxx';
+      render(current);
+    } else {
+      renderAlt(id);
+      if (retail) retail.style.display = 'none';
+      if (alt) alt.style.display = '';
+      if (pkg) pkg.style.display = 'none';
+      if (no) no.textContent = '结算单编号：' + ALT_USERS[id].no;
+      if (date) date.textContent = '生成日期：' + ALT_USERS[id].date;
+      renderAltFaqs(id);
+    }
+    const greetMsg = id === 'gen'
+      ? '您好，我是智问。已为您加载发电企业结算单，点击「结算电费合计」数字可查看计算口径与条款依据。'
+      : (id === 'retailer'
+        ? '您好，我是智问。已为您加载售电公司结算单，点击「售电公司收益」数字可查看计算口径与条款依据。'
+        : '您好，我是智问。已为您加载零售用户结算单，点击结算单中的数字可查看公式与条款依据。');
+    if (id !== 'user') addMsg('assistant', greetMsg);
+    refreshContext();
+  }
+
+  document.getElementById('idSwitch').addEventListener('click', function (e) {
+    const btn = e.target.closest('.pkg-tab');
+    if (!btn) return;
+    setIdentity(btn.dataset.id);
+  });
+
+  document.getElementById('monthSelect').addEventListener('change', function (e) {
+    currentMonth = e.target.value;
+    render(current);
+  });
+
+  /* 中间价格点击/上下箭头切换（三个价格循环展示，每次显示 2 个） */
+  function switchPrices(dir) {
+    const list = document.getElementById('priceList');
+    if (!list) return;
+    const d = dir || 1;
+    list.classList.add('fade-out');
+    setTimeout(function () {
+      priceOffset = (priceOffset + d + PRICE_DEFS.length) % PRICE_DEFS.length;
+      renderPriceCards(PACKAGES[current]);
+      list.classList.remove('fade-out');
+      list.classList.add('fade-in');
+      setTimeout(function () { list.classList.remove('fade-in'); }, 500);
+    }, 180);
+  }
+  /* 价格看板已并入仪表看板 */
+
+  /* 导出 */
+  const exportBtnEl = document.getElementById('exportBtn');
+  const exportMenuEl = document.getElementById('exportMenu');
+  exportBtnEl.addEventListener('click', function (e) {
+    e.stopPropagation();
+    exportMenuEl.classList.toggle('show');
+  });
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.export-wrap')) exportMenuEl.classList.remove('show');
+  });
+  exportMenuEl.addEventListener('click', function (e) {
+    const btn = e.target.closest('[data-export]');
+    if (!btn) return;
+    exportMenuEl.classList.remove('show');
+    if (btn.dataset.export === 'pdf') {
+      window.print();
+    } else {
+      exportCSV();
+    }
+  });
+
+  function exportCSV() {
+    const target = activeIdentity === 'user' ? document.getElementById('retailView') : document.getElementById('altView');
+    const rows = [['交互结算单原型（非正式结算依据）'], ['主体', roleName()], ['账期', activeIdentity === 'user' ? currentMonth : '2026年08月']];
+    if(activeIdentity === 'user') rows.push(['套餐', PACKAGES[current].name], ['合同示例价', PACKAGES[current].settlePrice], ['执行价', PACKAGES[current].price]);
+    target.querySelectorAll('table').forEach(table => {
+      rows.push([]); const head = table.previousElementSibling;
+      if(head) rows.push([head.textContent.trim()]);
+      table.querySelectorAll('tr').forEach(tr => rows.push(Array.from(tr.cells).map(td => td.textContent.trim())));
+    });
+    rows.push([], ['独立绿电算例不计入账单汇总'], ['历史规则与新版规则分开，详见原型条款提示']);
+    const csv = rows.map(r => r.map(c => '"' + String(c).replace(/"/g, '""') + '"').join(',')).join('\r\n');
+    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['\ufeff'+csv], {type:'text/csv;charset=utf-8'})); a.download = '结算单演示_'+roleName()+'_'+(activeIdentity==='user'?currentMonth:'2026年08月')+'.csv'; document.body.appendChild(a); a.click(); setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},120); showToast('已导出当前主体及账期示例');
+  }
+
+  function send() {
+    const v = input.value.trim();
+    if (!v) return;
+    addMsg('user', v);
+    input.value = '';
+    const reply = resolveQuestion(v);
+    if (reply && reply.handled) return; if (typeof reply === 'object') addCalcMsg(reply); else addMsg('assistant', reply);
+  }
+
+  document.getElementById('qaSend').addEventListener('click', send);
+  input.addEventListener('keydown', e => {
+    if (e.key === 'Enter') { e.preventDefault(); send(); }
+  });
+
+  /* 点击结算单中的计算结果 → 智问给出公式与条款依据 */
+  document.addEventListener('click', e => {
+    const el = e.target.closest('[data-calc]');
+    if (el) {
+      e.preventDefault();
+      explain(el.dataset.calc, el);
+    }
+  });
+
+  /* Presentation enhancements: all amounts remain demo data, no network calls. */
+  let activeIdentity = 'user';
+  let selectedElement = null;
+  function roleName(){return {user:'零售用户',gen:'发电企业',retailer:'售电公司'}[activeIdentity]}
+  function refreshContext(){
+    const month = activeIdentity === 'user' ? currentMonth : '2026年08月';
+    document.getElementById('demoContext').textContent = roleName() + ' · ' + month + (activeIdentity === 'user' ? ' · ' + PACKAGES[current].name + '（模拟参数）' : ' · 脱敏结算依据样例') + '　｜　绿电为独立算例';
+    document.getElementById('selectionText').textContent = '当前：尚未选择科目';
+    document.getElementById('locateCalc').disabled = true;
+    selectedElement = null;
+    setTimeout(enableCalcKeys,0);
+  }
+  function enableCalcKeys(){
+    document.querySelectorAll('.statement-col [data-calc],.statement-col .alt-calc,.statement-col .green-calc').forEach(el=>{
+      el.setAttribute('tabindex','0');el.setAttribute('role','button');el.title='点击或按 Enter 查看公式与依据';
+      el.setAttribute('aria-label', '查看 '+el.textContent+' 的计算说明');
+      const k=el.dataset.calc;if(k==='price'||k==='cap1')el.classList.add('v-t');if(k==='cap2')el.classList.add('v-p');
+    });
+    document.querySelectorAll('#idSwitch .pkg-tab').forEach(el=>el.setAttribute('aria-pressed',String(el.classList.contains('active'))));
+  }
+  function focusValue(el){
+    selectedElement=el;
+    const row=el.closest('tr');
+    const label=row?.querySelector('.subj')?.textContent.trim() || row?.querySelector('td')?.textContent.trim() || el.closest('.pd-stat')?.querySelector('.pd-k')?.textContent || '执行结算价';
+    document.getElementById('selectionText').textContent='当前：'+label+' · '+el.textContent.trim();
+    document.getElementById('locateCalc').disabled=false;
+  }
+  document.getElementById('locateCalc').addEventListener('click',()=>{
+    if(selectedElement?.isConnected){selectedElement.scrollIntoView({block:'center',behavior:'smooth'});selectedElement.focus({preventScroll:true});}
+  });
+  document.getElementById('resetCalc').addEventListener('click',()=>{
+    clearChips();selectedElement=null;document.getElementById('selectionText').textContent='当前：尚未选择科目';document.getElementById('locateCalc').disabled=true;
+  });
+  document.addEventListener('click',e=>{
+    const el=e.target.closest('.statement-col [data-calc],.statement-col .alt-calc,.statement-col .green-calc');
+    if(el){clearChips();focusValue(el)}
+  },true);
+  document.addEventListener('keydown',e=>{
+    if((e.key==='Enter'||e.key===' ')&&e.target.matches('.statement-col [data-calc],.statement-col .alt-calc,.statement-col .green-calc')){
+      e.preventDefault();e.target.click();
+    }
+  });
+  function traceHTML(c){
+    const independent=c.label.includes('环境价值')&&!c.label.includes('封顶');
+    const basis=independent?'4月版结算示例 · 算例21—23（第19—20页）':
+      activeIdentity==='user'?'4月版结算示例 · 算例14—16（第13—15页）；金额与价格为演示参数':
+      activeIdentity==='retailer'?'8月售电公司脱敏结算依据；4月版结算示例 · 算例4、7、10—17（按具体科目）':
+      '8月发电企业脱敏结算依据；4月版结算示例 · 算例1—3、5—6、8—13（按具体科目）';
+    const latest=(independent||c.label.includes('绿电环境价值封顶价'))?'2026年第二次修订版》第34条（零售环境权益）':
+      c.label.includes('保底')||(activeIdentity==='user'&&current==='floor'&&c.label.includes('套餐'))?'2026年第二次修订版》第35条（保底售电）':
+      c.label.includes('收益')||c.label.includes('电费')?'2026年第二次修订版》第54条（零售结算原则）':'2026年第二次修订版》第32条（常规套餐、封顶价格）';
+    const showLatest=(activeIdentity==='user'&&!c.label.includes('大写金额'))||independent||c.label.includes('收益');
+    const narrative=c.detail||'公式按原型所取得的月度数据或独立算例展示；若涉及分时清分或分摊明细，须结合原始数据进一步复核。';
+    return '<div class="trace-detail">'+esc(narrative)+'</div><div class="cc-clause"><b>条款依据（历史算例引用）：</b>'+esc(c.clause)+'</div><details class="trace-source"><summary>查看数据来源与规则版本</summary><p>'+esc(basis)+'</p>'+(showLatest?'<p><b>新版参考（不追溯套用）：</b>《福建电力市场零售交易实施细则（'+esc(latest)+'；封面日期为2026年10月，实际适用以正式生效文件为准。新版第32条市场均价采用批发结算综合均价，不应沿用旧算例的电能量均价口径。</p>':'')+'<p>仅用于结算解释展示，不可替代正式结算依据及异议处理。</p></details>';
+  }
+  const baseExplain=explain;
+  explain=function(id,el){
+    if(id==='qty'){
+      const p=PACKAGES[current];
+      const c={label:'零售用户 · 结算电量',formula:'本演示：结算电量 = 实际用电量（无另列退补）',values:chip(p.elec,'v-b')+' MWh',clause:'4月版结算示例算例16；零售合同参数与实际用电量为结算输入。',detail:'本原型未提供分时计量曲线及追退补明细，不能据此核实实际计量数据。'};
+      addCalcMsg(c);highlightRow(el.closest('tr'));return;
+    }
+    baseExplain(id,el);
+    if(id==='fee' && el.closest('.summary-tbl')){
+      const price=document.querySelector('.pd-price [data-calc="price"]');
+      if(price) {price.classList.add('chip','v-t');}
+    }
+  };
+  // Future AI connection contract: the eventual authenticated backend receives
+  // only the selected settlement scope plus traceable evidence IDs, never arbitrary
+  // account data; it must resolve effective rule versions and enforce role access.
+  // This demo uses local rules only and makes no external requests.
+  function buildQuestionContext(question){
+    const e=selectedElement;
+    return {
+      question:String(question).trim(),
+      identity:activeIdentity,
+      settlementMonth:activeIdentity==='user'?currentMonth:'2026年08月',
+      packageCode:activeIdentity==='user'?current:null,
+      selectedField:e?.dataset.calc||e?.dataset.alt||e?.dataset.green||null,
+      displayedValue:e?.textContent?.trim()||null,
+      evidenceIds:['settlement-example-2026-04',activeIdentity==='user'?'retail-demo-parameters':'masked-statement-2026-08-'+activeIdentity],
+      newerRuleReference:'retail-rules-2026-10-reference-only',
+      demo:true
+    };
+  }
+  function resolveQuestion(question){
+    const context=buildQuestionContext(question);
+    return answer(context.question);
+  }
+  // Add retail role-specific FAQ routing; alt roles never use retail FAQ answers.
+  answer=function(q){
+    const t=q.trim();
+    const matches=(words)=>words.some(k=>t.includes(k));
+    function trigger(el){if(!el)return null;el.click();return {handled:true}}
+    if(activeIdentity==='user'&&matches(['P封顶1、P封顶2','P封顶1和P封顶2']))return 'P封顶1用于电能量价格；P封顶2用于绿色电力环境价值价格。两者按各自的均价及系数计算，点击价格看板可分别查看。';
+    if(activeIdentity==='user'&&matches(['绿电封顶','P封顶2','6.974']))return trigger(document.querySelector('.pkg-card [data-calc="cap2"]'));
+    if(matches(['绿电','环境价值','环境权益','绿证'])){
+      if(matches(['费用','电费','金额']))return trigger(document.querySelector((activeIdentity==='user'?'#retailView':'#altView')+' [data-green="fee"]'))||'请点击绿电费用。';
+      if(matches(['电量','取小','怎么算'])) return trigger(document.querySelector((activeIdentity==='user'?'#retailView':'#altView')+' [data-green="qty"]'))||'请点击独立绿电算例查看电量。';
+      return trigger(document.querySelector((activeIdentity==='user'?'#retailView':'#altView')+' [data-green="price"]'))||'请查看独立绿电算例。';
+    }
+    if(activeIdentity==='retailer'){
+      if(matches(['收益','利润','赚','差额']))return trigger(document.querySelector('#altView [data-alt="ret-income"]'));
+      if(matches(['购电侧','批发','购电费'])){const els=[...document.querySelectorAll('#altView .total .alt-calc[data-f="fee"]')];return trigger(els[0])}
+      if(matches(['售电侧','售出','零售费用'])){const els=[...document.querySelectorAll('#altView .total .alt-calc[data-f="fee"]')];return trigger(els[1])}
+      if(matches(['偏差']))return ALT_FAQS.retailer[3].a;
+      if(matches(['保底','套餐']))return ALT_FAQS.retailer[matches(['保底'])?4:2].a+'（参照4月算例；新版见10月版第32、35条，不能直接追溯套用。）';
+    } else if(activeIdentity==='gen'){
+      if(matches(['结算电费','总电费','总额','合计','收入','收益']))return trigger(document.querySelector('#altView [data-alt="gen-total"]'));
+      if(matches(['偏差']))return ALT_FAQS.gen[2].a;
+      if(matches(['上网','结算电量']))return ALT_FAQS.gen[1].a;
+      if(matches(['回收','超额','缺额']))return ALT_FAQS.gen[3].a;
+      if(matches(['现货']))return '参见4月版算例1—3。发电主体类别决定分时结算口径；原型仅列示月度实时偏差金额，不由月均价反推精确分时数据。';
+    } else {
+      if(matches(['P封顶2','绿电封顶','6.974']))return trigger(document.querySelector('.pkg-card [data-calc="cap2"]'));
+      if(matches(['P封顶1','电能量封顶','封顶系数','封顶价']))return trigger(document.querySelector('.pkg-card [data-calc="cap1"]'));
+      if(matches(['执行价','为什么按','套餐价','套餐结算价','保底','约定价']))return trigger(document.querySelector('.pd-price [data-calc="price"]'));
+      if(matches(['电费','金额','计算费用']))return trigger(document.querySelector('#retailView [data-calc="fee"]'));
+      if(matches(['合同电量','偏差电量','斜杠']))return PACKAGES[current].faqs[3].a;
+      if(matches(['电量','用电量']))return trigger(document.querySelector('#retailView [data-calc="qty"]'));
+      if(matches(['层级','科目','清分']))return PACKAGES[current].faqs[4].a;
+    }
+    if(matches(['依据','规则','条款','版本']))return '当前历史算例依据为《福建电力市场结算示例及说明》（2026年4月版）。2026年10月第二次修订版仅作新版参考；如需确定履约月具体适用文件，须人工核实生效日期。';
+    if(matches(['异议','投诉','不对','错误','核对']))return '请记录主体、账期、科目编码、列示值和疑问，按现行规则向业务人员申请复核。本原型不提交正式异议，也不更改结算结果。';
+    return '当前为本地规则检索演示，未匹配到有依据的答案。请点击具体费用或选择“常用问题”；无法核实的业务问题应由人工复核。';
+  };
+  // FAQ cards use the same routed formula display, not duplicated hardcoded answers.
+  ask=function(q,a){
+    addMsg('user',q);
+    const result=resolveQuestion(q);
+    if(result && typeof result==='object' && result.handled)return;
+    addMsg('assistant',typeof result==='string' && !result.startsWith('当前为本地规则检索')?result:a+'（本地示例说明；实际口径以当期有效规则为准。）');
+  };
+  // Context-aware highlight for payoff and totals, mapping fields rather than equal-looking text.
+  const originalHighlightAlt=highlightAltRow;
+  highlightAltRow=function(rowId){
+    originalHighlightAlt(rowId);
+    const alt=selectedElement?.dataset.alt;
+    if(alt==='ret-income'){
+      const feeRows=[...document.querySelectorAll('#altView .total .alt-calc[data-f="fee"]')];
+      if(feeRows[0]){feeRows[0].classList.remove('v-o','v-t');feeRows[0].classList.add('chip','v-b');}
+      if(feeRows[1]){feeRows[1].classList.remove('v-o','v-b');feeRows[1].classList.add('chip','v-t');}
+      selectedElement.classList.add('chip','v-o');
+    }
+  };
+
+/* Independent analysis and simulation workspaces. No real settlement writes. */
+let exTab='detail';
+let exScenario={q:3.72,market:380,cap:5,add:25,fixed:400,share:50};
+let exScenarioContext='';
+const exNames={detail:'结算明细',analysis:'结算分析',trial:'套餐试算',rules:'规则指引'};
+const exPanel=document.getElementById('exPanel');
+const exRound=n=>Math.round((n+Number.EPSILON)*100)/100;
+const exMoney=n=>Number(n).toLocaleString('zh-CN',{minimumFractionDigits:2,maximumFractionDigits:2});
+const exNum=(n,k=3)=>Number(n).toLocaleString('zh-CN',{minimumFractionDigits:k,maximumFractionDigits:k});
+const exSigned=n=>(n>0?'+':'')+exMoney(n);
+const exMonth=()=>activeIdentity==='user'?currentMonth:'2026年08月';
+function exRetail(month=currentMonth,pkg=current){const d=MONTH_DATA[month][pkg];return {qty:+d.qty,fee:+d.fee,price:+PACKAGES[pkg].price}}
+function exAttribution(){
+ const keys=Object.keys(MONTH_DATA).sort(), i=keys.indexOf(currentMonth), now=exRetail();
+ if(i<1)return {now,prev:null,keys};
+ const prev=exRetail(keys[i-1]), delta=exRound(now.fee-prev.fee);
+ const qty=exRound((now.qty-prev.qty)*prev.price), price=exRound(now.qty*(now.price-prev.price));
+ return {now,prev,priorMonth:keys[i-1],delta,qty,price,rounding:exRound(delta-qty-price),keys};
+}
+function exAltData(){
+ const rs=ALT_USERS[activeIdentity].t2;
+ if(activeIdentity==='gen'){
+  const sum=prefix=>rs.filter(r=>r.fee&&String(r.code).startsWith(prefix)).reduce((s,r)=>s+Number(r.fee),0);
+  let long=exRound(sum('0101')),spot=exRound(sum('0102')),other=exRound(sum('02')),total=+rs.find(r=>r.totalCalc==='gen-total').total[3];
+  return {long,spot,other,total,qty:+rs.find(r=>r.totalCalc==='gen-total').total[1],contract:+rs.find(r=>r.totalCalc==='gen-total').total[0]};
+ }
+ const buy=+rs.find(r=>r.totalCalc==='ret-buy-total').total[3],sell=+rs.find(r=>r.totalCalc==='ret-sell-total').total[3];
+ const fee=code=>+rs.find(r=>r.code===code&&r.fee).fee;
+ return {buy,sell,profit:exRound(sell-buy),qty:+rs.find(r=>r.totalCalc==='ret-buy-total').total[1],long:fee('0101'),spot:fee('0102'),other:fee('02')};
+}
+function exHead(title,sub){return '<div class="ex-head"><div><h2>'+esc(title)+'</h2><div class="ex-sub">'+esc(sub)+'</div></div><span class="ex-badge warn">演示数据</span></div>'}
+function exContext(){
+ if(activeIdentity!=='user')return '<div class="ex-context"><b>'+roleName()+'</b><span>2026年08月</span><span class="ex-badge">脱敏样本 · 仅一个账期</span></div>';
+ return '<div class="ex-context"><b>零售用户</b><label>账期 <select id="exMonth">'+Object.keys(MONTH_DATA).map(m=>'<option '+(m===currentMonth?'selected':'')+'>'+m+'</option>').join('')+'</select></label><label>套餐 <select id="exPackage">'+Object.entries(PACKAGES).map(([k,p])=>'<option value="'+k+'" '+(k===current?'selected':'')+'>'+esc(p.name)+'</option>').join('')+'</select></label><span class="ex-badge">模拟参数</span></div>';
+}
+function exMetric(name,value,unit='',emph=false,note=''){return '<div class="ex-card'+(emph?' emph':'')+'"><div class="ex-metric-name">'+esc(name)+'</div><div class="ex-metric-value">'+esc(value)+'<span class="ex-metric-unit">'+esc(unit)+'</span></div>'+(note?'<div class="ex-sub" style="margin-top:7px">'+esc(note)+'</div>':'')+'</div>'}
+function exBar(name,value,max,color=''){return '<div class="ex-row"><span style="flex:0 0 33%;min-width:0">'+esc(name)+'</span><div class="ex-track"><div class="ex-fill '+color+'" style="width:'+Math.min(100,Math.abs(value)/Math.max(1,max)*100)+'%"></div></div><strong>'+exSigned(value)+'</strong></div>'}
+function exSummary(){
+ if(activeIdentity==='user'){
+  const a=exAttribution();let s=exMonth()+'，'+PACKAGES[current].name+'示例的结算电量为 '+exNum(a.now.qty)+' MWh，执行电价 '+exNum(a.now.price)+' 元/MWh，电能量结算费用 '+exMoney(a.now.fee)+' 元。';
+  if(a.prev)s+='与同套餐'+a.priorMonth+'的模拟数据相比，费用变化 '+exSigned(a.delta)+' 元；电量效应 '+exSigned(a.qty)+' 元，价格效应 '+exSigned(a.price)+' 元'+(a.rounding?'，列示舍入差 '+exSigned(a.rounding)+' 元':'')+'。'+(a.price===0?'各月示例采用同一执行价，费用变化来自电量变化。':'按先电量、后价格的顺序拆分。');
+  else s+='当前为最早的演示账期，缺少上月数据，不给出环比判断。';
+  return s+' 独立绿电环境价值算例不计入上述费用。以上均为演示分析，不是完整终端电费账单。';
+ }
+ const a=exAltData();
+ if(activeIdentity==='gen')return '8月发电企业脱敏样本：上网结算电量 '+exNum(a.qty)+' MWh，合同电量 '+exNum(a.contract)+' MWh。中长期结算 '+exMoney(a.long)+' 元、现货及调平 '+exSigned(a.spot)+' 元、其他分摊补偿净额 '+exSigned(a.other)+' 元，合计 '+exMoney(a.total)+' 元。仅有单月样本，不能判断环比变化或分时价格原因。';
+ return '8月售电公司脱敏样本：购电侧 '+exMoney(a.buy)+' 元，售电侧 '+exMoney(a.sell)+' 元，两侧市场化结算差额 '+exMoney(a.profit)+' 元；购电侧主要由中长期 '+exMoney(a.long)+' 元、现货及调平 '+exMoney(a.spot)+' 元、其他费用 '+exMoney(a.other)+' 元构成。差额不等于企业净利润；仅有单月样本，不判断趋势。';
+}
+function exSummaryCard(){return '<div class="ex-card"><h3>本期结算摘要</h3><div class="ex-summary" id="exSummaryText">'+esc(exSummary())+'</div><div class="ex-actions"><button class="ex-btn primary" data-ex-action="summary">智问解读</button><button class="ex-btn" data-ex-action="download">导出分析摘要</button></div><div class="ex-sub" style="margin-top:9px">由当前示例数据及确定性规则生成，非AI模型推断，也非正式结算材料。</div></div>'}
+function exAnalysis(){
+ let h=exHead('结算分析','月度费用、构成与变动情况')+exContext();
+ if(activeIdentity==='user'){
+  const a=exAttribution(), max=Math.max(...a.keys.map(m=>exRetail(m).fee));
+  let change=a.prev?exSigned(a.delta):'—';
+  h+='<div class="ex-grid">'+exMetric('本月电能量结算费',exMoney(a.now.fee),'元',true)+exMetric('结算电量',exNum(a.now.qty),'MWh')+exMetric('对前一演示账期',change,a.prev?'元':'',false,a.prev?((a.delta/a.prev.fee)*100).toFixed(2)+'%（环比）':'缺少可比账期')+'</div>';
+  h+='<div class="ex-card"><h3>同套餐演示费用走势</h3><div class="ex-trend">'+a.keys.map(m=>'<div class="ex-col '+(m===currentMonth?'current':'')+'"><strong>'+exMoney(exRetail(m).fee)+'</strong><div class="ex-h" style="height:'+exRetail(m).fee/max*75+'%"></div></div>').join('')+'</div><div class="ex-trend-label">'+a.keys.map(m=>'<span>'+m.slice(5)+'</span>').join('')+'</div><div class="ex-sub">单位：元。各月为原有模拟数据，非实际历史交易数据。</div></div>';
+  if(a.prev){
+   const peak=Math.max(Math.abs(a.qty),Math.abs(a.price),Math.abs(a.rounding),1);
+   h+='<div class="ex-card"><h3>费用变化归因 <span class="ex-badge">'+a.priorMonth.slice(5)+' → '+currentMonth.slice(5)+'</span></h3>'+exBar('电量变化效应',a.qty,peak,a.qty<0?'neg':'teal')+exBar('价格变化效应',a.price,peak,a.price<0?'neg':'')+(a.rounding?exBar('列示舍入差',a.rounding,peak):'')+'<div class="ex-line"></div><div class="ex-row"><strong>总费用变化</strong><strong>'+exSigned(a.delta)+' 元</strong></div><details class="ex-sub"><summary>计算口径与边界</summary><p>电量效应＝（本月电量−上月电量）×上月执行价；价格效应＝本月电量×（本月执行价−上月执行价）。以列示金额差为总变化，舍入差单列。当前原型各月执行价相同，故价格效应为零。</p></details><div class="ex-actions"><button class="ex-btn" data-ex-action="attribution">智问解释变化原因</button></div></div>';
+  }else h+='<div class="ex-notice">没有上一账期的同套餐数据，暂不计算环比及归因。</div>';
+ }else{
+  const a=exAltData();
+  if(activeIdentity==='gen'){
+   h+='<div class="ex-grid">'+exMetric('结算电费',exMoney(a.total),'元',true)+exMetric('结算电量',exNum(a.qty),'MWh')+exMetric('合同偏差电量',exNum(a.qty-a.contract),'MWh')+'</div><div class="ex-card"><h3>市场结算收入构成</h3>'+exBar('中长期交易',a.long,Math.abs(a.long),'teal')+exBar('现货及调平',a.spot,Math.abs(a.long),'neg')+exBar('其他分摊补偿净额',a.other,Math.abs(a.long),'neg')+'<div class="ex-line"></div><div class="ex-row"><b>本月合计</b><b>'+exMoney(a.total)+' 元</b></div><div class="ex-sub">正负金额依样本列示，按末级科目归类，不重复累加父子科目。</div></div>';
+  }else{
+   h+='<div class="ex-grid">'+exMetric('购电侧合计',exMoney(a.buy),'元')+exMetric('售电侧合计',exMoney(a.sell),'元')+exMetric('市场化结算差额',exMoney(a.profit),'元',true)+'</div><div class="ex-card"><h3>购电侧成本构成</h3>'+exBar('中长期交易',a.long,a.buy,'teal')+exBar('现货及调平',a.spot,a.buy)+exBar('其他分摊补偿等',a.other,a.buy)+'<div class="ex-line"></div><div class="ex-row"><b>购电侧合计</b><b>'+exMoney(a.buy)+' 元</b></div><div class="ex-sub">售电侧减购电侧为市场化结算差额，并非企业净利润。</div></div>';
+  }
+  h+='<div class="ex-notice warn">当前只提供8月脱敏结算依据。仅展示本期结构，不虚构历史账期或费用变化原因。</div>';
+ }
+ return h+exSummaryCard();
+}
+function exTrialCalc(p=exScenario){
+ const cap=p.market*(1+p.cap/100),floating=p.market+p.add,mixed=p.fixed*p.share/100+p.market*(1-p.share/100);
+ return {cap,rows:[{name:'市场均价＋浮动价',contract:floating,exec:Math.min(floating,cap),fee:exRound(p.q*Math.min(floating,cap)),saved:exRound(p.q*Math.max(floating-cap,0))},{name:'固定价格＋市场均价',contract:mixed,exec:Math.min(mixed,cap),fee:exRound(p.q*Math.min(mixed,cap)),saved:exRound(p.q*Math.max(mixed-cap,0))}]};
+}
+function exTrial(){
+ let h=exHead('零售套餐情景试算','相同用电量、市场均价下的常规套餐费用比较');
+ if(activeIdentity!=='user')return h+'<div class="ex-card"><h3>本功能面向零售用户</h3><p class="ex-sub">切换零售用户视角后即可使用。试算不修改任何结算依据。</p><button class="ex-btn primary" data-ex-action="to-user">切换零售用户</button></div>';
+ const ck=currentMonth+'/'+current;if(ck!==exScenarioContext){exScenarioContext=ck;exScenario.q=exRetail().qty;}
+ h+=exContext()+'<div class="ex-notice">依据2026年10月第二次修订版第32条的计算结构进行未来情景演示。综合均价、固定价占比、浮动价和封顶系数均为假设可调参数，不代表实际市场参数、生效条件或签约准入范围；不追溯代入原历史账单；保底售电不作为常规套餐候选项，仅可带入示例用电量。</div>';
+ const inp=(id,l,val,min,max,step)=>'<label>'+esc(l)+'<input class="ex-input" id="xs-'+id+'" data-ex-field="'+id+'" type="number" min="'+min+'" max="'+max+'" step="'+step+'" value="'+val+'"></label>';
+ h+='<div class="ex-card"><h3>设置共同交易情景</h3><div class="ex-fields">'+inp('q','用电量（MWh）',exScenario.q,0,1000000,0.001)+inp('market','假设批发市场综合均价（元/MWh）',exScenario.market,0,5000,0.001)+inp('cap','假设封顶系数（%）',exScenario.cap,0,100,0.1)+inp('add','约定浮动价（元/MWh）',exScenario.add,-1000,1000,0.001)+inp('fixed','约定固定价（元/MWh）',exScenario.fixed,0,5000,0.001)+inp('share','假设固定价格权重（%）',exScenario.share,0,100,1)+'</div><div class="ex-actions"><button class="ex-btn" data-ex-action="trial-reset">恢复示例参数</button></div></div><div id="exTrialResult"></div>';
+ return h;
+}
+function exTrialResult(){
+ const out=document.getElementById('exTrialResult');if(!out||activeIdentity!=='user')return;
+ const t=exTrialCalc(),r=t.rows;
+ if(r.some(x=>x.contract<0)){out.innerHTML='<div class="ex-notice warn">情景套餐价格为负，请调整输入参数；本演示不处理负套餐价格。</div>';return;}
+ const min=Math.min(...r.map(x=>x.fee)),diff=exRound(Math.abs(r[0].fee-r[1].fee));
+ out.innerHTML='<div class="ex-grid two">'+exMetric('假设封顶价格',exNum(t.cap),'元/MWh',true)+exMetric('两方案费用差',exMoney(diff),'元',false,'同电量、同市场均价')+'</div><div class="ex-card"><h3>套餐价格与费用对比</h3><table class="ex-table"><thead><tr><th style="width:31%">方案</th><th>套餐价</th><th>执行价</th><th>试算费用</th></tr></thead><tbody>'+r.map(x=>'<tr><td>'+x.name+'<div class="ex-sub">'+(x.contract>t.cap?'触发封顶':'未触发封顶')+'</div></td><td>'+exNum(x.contract)+'</td><td>'+exNum(x.exec)+'</td><td class="'+(x.fee===min?'lower':'')+'">'+exMoney(x.fee)+'</td></tr>').join('')+'</tbody></table><div class="ex-sub" style="margin-top:7px">价格单位：元/MWh；费用单位：元。仅电能量部分，按未舍入中间值计算后金额保留至分。</div><div class="ex-line"></div><div class="ex-row"><span>方案A封顶减少费用</span><strong>'+exMoney(r[0].saved)+' 元</strong></div><div class="ex-row"><span>方案B封顶减少费用</span><strong>'+exMoney(r[1].saved)+' 元</strong></div><div class="ex-notice">方案A＝综合均价＋浮动价；方案B＝固定价×约定比例＋综合均价×剩余比例。触发封顶时按假设封顶价计算。</div><div class="ex-actions"><button class="ex-btn primary" data-ex-action="trial-ask">智问解释试算结果</button></div></div>';
+}
+function exRules(){
+ const table='<table class="ex-table rules-table"><thead><tr><th>事项</th><th>4月版算例</th><th>10月第二次修订版参考</th></tr></thead><tbody><tr><td>市场均价口径</td><td>算例14—15采用售电公司电能量均价</td><td>第32条：批发市场结算综合均价</td></tr><tr><td>常规电能量套餐</td><td>算例15列示不同示例套餐</td><td>第32条：市场均价＋浮动价、固定价格＋市场均价</td></tr><tr><td>零售结算原则</td><td>算例16—17：电量、套餐价、购售侧费用</td><td>第54条：零售结算参数与实际用电量；市场化交易收益</td></tr><tr><td>绿电环境权益</td><td>算例21—23为独立算例</td><td>第34条：零售绿电环境权益套餐及传导系数</td></tr><tr><td>保底售电</td><td>原型仅提供独立模拟示例</td><td>第35条：保底售电价格，无需另签合同</td></tr></tbody></table>';
+ return exHead('规则指引与版本提示','账期适用性及规则差异')+exContext()+'<div class="ex-card"><h3>规则与账期关系</h3><div class="ex-timeline"><div class="ex-event"><span class="ex-badge">历史算例参考</span><b>2026年4月</b><p>《福建电力市场结算示例及说明》4月版，编制依据截至2026年4月1日。</p></div><div class="ex-event"><span class="ex-badge">当前账期</span><b>'+esc(exMonth())+'</b><p>'+ (activeIdentity==='user'?'当前零售结算参数为模拟示例；实际历史单据需按当期有效文件处理。':'8月脱敏结算依据，仅反映该份样本。')+'</p></div><div class="ex-event"><span class="ex-badge warn">新版参考 · 生效待核</span><b>2026年10月</b><p>《福建电力市场零售交易实施细则（2026年第二次修订版）》封面日期。不得将其自动追溯用于8月账单。</p></div></div></div><div class="ex-card"><h3>规则差异及业务影响</h3>'+table+'<div class="ex-notice">对照为资料所列规则与算例之间的差异，不能据此认定全部内容是新增制度，也不能推断确切生效日期。实际业务请核实当期生效文件。</div><div class="ex-actions"><button class="ex-btn primary" data-ex-action="rules-ask">智问说明版本影响</button></div></div>';
+}
+function exRender(){
+ const detail=exTab==='detail',sheet=document.querySelector('.sheet'),pkg=document.querySelector('.pkg-card');
+ if(sheet)sheet.style.display=detail?'':'none';if(pkg)pkg.style.display=detail&&activeIdentity==='user'?'':'none';
+ exPanel.hidden=detail;
+ document.querySelectorAll('[data-ex-tab]').forEach(b=>b.setAttribute('aria-selected',String(b.dataset.exTab===exTab)));
+ if(detail)return;
+ exPanel.innerHTML=exTab==='analysis'?exAnalysis():exTab==='trial'?exTrial():exRules();
+ if(exTab==='trial')exTrialResult();
+}
+function exFaq(){
+ if(exTab==='detail'){if(activeIdentity==='user')renderFaq(PACKAGES[current]);else renderAltFaqs(activeIdentity);return;}
+ const qs=exTab==='analysis'?['本期结算摘要是什么？','费用为什么变化？']:exTab==='trial'?['两种套餐试算结果如何？','封顶机制如何影响费用？']:['为什么要区分规则版本？','新版市场均价口径有什么变化？'];
+ faqList.innerHTML='';qs.forEach((q,i)=>{let b=document.createElement('button');b.className='faq-item';b.type='button';b.innerHTML='<span class="faq-no">0'+(i+1)+'</span><span class="faq-q">'+esc(q)+'</span><span class="faq-arrow">›</span>';b.addEventListener('click',()=>{addMsg('user',q);addMsg('assistant',exAnswer(q))});faqList.appendChild(b)});
+}
+function exSetTab(t){
+ if(!exNames[t])return;exTab=t;selectedElement=null;clearChips();document.getElementById('locateCalc').disabled=true;document.getElementById('selectionText').textContent='当前：'+exNames[t];exRender();exPanel.scrollTop=0;exFaq();
+ 
+}
+function exAnswer(q){
+ if(exTab==='analysis'){if(!/摘要|分析|变化|原因|构成|解读|收益|费用|电量|电价/.test(q))return '当前分析页只能解释本期费用、构成及已有账期变化。其他问题请返回结算明细咨询。';if(q.includes('变化')&&activeIdentity!=='user')return '该主体只有8月脱敏账期，暂不能开展环比对比。当前仅分析费用构成。';return exSummary();}
+ if(exTab==='trial'){
+  if(!/试算|套餐|封顶|影响|结果|价格|费用|解读/.test(q))return '当前试算仅解释假设参数与两个常规套餐的对比结果。';
+  if(activeIdentity!=='user')return '请先切换到零售用户，试算功能限于常规电能量套餐。';
+  const t=exTrialCalc();if(t.rows.some(x=>x.contract<0))return '请先调整不适用的负套餐价格参数。';
+  return '本情景固定用电量 '+exNum(exScenario.q)+' MWh，假设封顶价格 '+exNum(t.cap)+' 元/MWh。'+t.rows.map(r=>r.name+'执行价 '+exNum(r.exec)+' 元/MWh、试算 '+exMoney(r.fee)+' 元（'+(r.contract>t.cap?'触发封顶':'未触发封顶')+'）').join('；')+'。该结果仅为假设条件下对比，不推荐实际签约，也不修改正式账单。';
+ }
+ if(exTab==='rules'){if(!/规则|版本|均价|条款|影响|口径/.test(q))return '当前仅解释所列历史算例和新版参考之间的关系；其他政策问题需要核实原文。';return '4月结算示例使用电能量均价；10月第二次修订版第32条采用批发市场结算综合均价（包括规定的相关度电折合费用）。前者用于原型历史算例，后者仅作未来情景参考。新版具体适用时点须核实正式生效文件。';}
+ return '';
+}
+const exBaseResolve=resolveQuestion;
+resolveQuestion=function(q){return exTab==='detail'?exBaseResolve(q):exAnswer(q)};
+const exBaseRefresh=refreshContext;
+refreshContext=function(){exBaseRefresh();exRender();if(exTab!=='detail')exFaq()};
+document.getElementById('exTabs').addEventListener('click',e=>{const b=e.target.closest('[data-ex-tab]');if(b)exSetTab(b.dataset.exTab)});
+exPanel.addEventListener('change',e=>{
+ if(e.target.id==='exMonth'){currentMonth=e.target.value;render(current);}
+ if(e.target.id==='exPackage'){render(e.target.value);}
+ if(e.target.dataset.exField){const v=Number(e.target.value);if(!e.target.value||!Number.isFinite(v)||!e.target.checkValidity()){e.target.value=exScenario[e.target.dataset.exField];showToast('请输入范围内的有效数字');}else exScenario[e.target.dataset.exField]=v;exTrialResult();}
+});
+exPanel.addEventListener('input',e=>{if(e.target.dataset.exField && e.target.value!==''&&e.target.checkValidity()){exScenario[e.target.dataset.exField]=Number(e.target.value);exTrialResult()}});
+exPanel.addEventListener('click',e=>{
+ const b=e.target.closest('[data-ex-action]');if(!b)return;const a=b.dataset.exAction;
+ if(a==='to-user'){setIdentity('user');return}
+ if(a==='trial-reset'){exScenario={q:exRetail().qty,market:380,cap:5,add:25,fixed:400,share:50};exRender();return}
+ if(a==='download'){
+  const text='【演示分析摘要 · 非正式结算依据】\n'+roleName()+' / '+exMonth()+'\n\n'+exSummary()+'\n\n市场规则适用以当期有效正式文件为准。';
+  const url=URL.createObjectURL(new Blob([text],{type:'text/plain;charset=utf-8'})),l=document.createElement('a');l.href=url;l.download='结算摘要_'+roleName()+'_'+exMonth()+'.txt';document.body.appendChild(l);l.click();l.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);showToast('演示摘要已导出');return;
+ }
+ addMsg('user',b.textContent.trim());addMsg('assistant',exAnswer(b.textContent.trim()));
+});
+  const initPkg = new URLSearchParams(location.search).get('pkg');
+  render(PACKAGES[initPkg] ? initPkg : 'fixed');
+</script>
+</body>
+</html>
+
+
